@@ -163,12 +163,13 @@ export const profile: ProfileData = {
       demoUrl: "https://studyplan.cloud"
     },
     {
-      name: "CRM Excel Data Processor",
-      subtitle: "Desktop Automation Tool for Customer Data",
+      name: "BDSorter",
+      subtitle: "CRM Birthday Excel-to-Qiscus CSV Sorter",
       type: "Internship Project · PT Kasoem",
       description:
-        "A desktop automation tool built as a farewell gift during my PT Kasoem internship to clean and process hundreds of thousands of Excel customer rows faster and more accurately.",
-      tags: ["Python", "Pandas", "Tkinter", "Excel Automation"]
+        "A desktop automation app built with Python, Pandas, and Tkinter as a farewell gift during my PT Kasoem internship. Splits customer Excel sheets by birth date (1-31), normalizes phone numbers, and exports Qiscus-ready CSVs across Hearing and Vision customer segments.",
+      tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
     },
     {
       name: "mikinoshibi",
