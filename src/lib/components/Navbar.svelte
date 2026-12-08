@@ -66,13 +66,9 @@
     color: var(--arctic-text);
   }
 
-  @media (max-width: 640px) {
-    .nav-links {
-      gap: 12px;
-    }
-
-    .nav-link {
-      font-size: 0.74rem;
+  @media (max-width: 768px) {
+    .navbar {
+      display: none;
     }
   }
 </style>
