@@ -160,7 +160,7 @@ export const profile: ProfileData = {
         "A full-stack academic task management web app that automatically calculates priority scores (0-100) based on deadline urgency, workload, difficulty, and academic weight.",
       tags: ["React 19", "Vite", "Tailwind CSS v4", "Express.js", "MySQL"],
       repoUrl: "https://github.com/rizkiawaluddin30-idk/studyplan",
-      demoUrl: "https://studyplan-taupe.vercel.app"
+      demoUrl: "https://studyplan.cloud"
     },
     {
       name: "CRM Excel Data Processor",
@@ -169,6 +169,16 @@ export const profile: ProfileData = {
       description:
         "A desktop automation tool built as a farewell gift during my PT Kasoem internship to clean and process hundreds of thousands of Excel customer rows faster and more accurately.",
       tags: ["Python", "Pandas", "Tkinter", "Excel Automation"]
+    },
+    {
+      name: "mikinoshibi",
+      subtitle: "Personal About Me & CV Website",
+      type: "Personal Project · Static Site",
+      description:
+        "My personal About Me and CV website (yes, the one you're looking at right now!), built with SvelteKit and a dark terminal-minimalist aesthetic.",
+      tags: ["SvelteKit", "Svelte 5", "TypeScript", "Vite", "Vercel"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/shibi",
+      demoUrl: "https://amiki.my.id"
     }
   ],
   contacts: [
