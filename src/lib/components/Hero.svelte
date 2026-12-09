@@ -51,6 +51,9 @@
           {p.ui.hero.github}
         </a>
         <a href="#contact" class="btn btn-ghost">{p.ui.hero.contact}</a>
+      </div>
+
+      <div class="lang-row">
         <LanguageSwitcher />
       </div>
     </div>
@@ -150,14 +153,21 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
+  }
+
+  .lang-row {
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
   }
 
   .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 10px 18px;
+    padding: 9px 15px;
+    white-space: nowrap;
     font-family: var(--font-mono);
     font-size: 0.84rem;
     border-radius: 4px;
