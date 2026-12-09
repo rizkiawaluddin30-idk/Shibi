@@ -469,7 +469,7 @@ const idProfile: ProfileData = {
     {
       name: "Studyplan",
       subtitle: "Sistem Manajemen & Prioritas Tugas Akademik Mahasiswa",
-      type: "Project Capstone · Full-Stack",
+      type: "Proyek Capstone · Full-Stack",
       description:
         "Aplikasi web manajemen tugas akademik yang menghitung skor prioritas otomatis (0-100) berdasarkan urgensi deadline, beban kerja, tingkat kesulitan, dan bobot akademik.",
       tags: ["React 19", "Vite", "Tailwind CSS v4", "Express.js", "MySQL"],
@@ -480,7 +480,7 @@ const idProfile: ProfileData = {
     {
       name: "BDSorter",
       subtitle: "Aplikasi Pemilah Excel Ulang Tahun CRM ke CSV Qiscus",
-      type: "Project Magang · PT Kasoem",
+      type: "Proyek Magang · PT Kasoem",
       description:
         "Aplikasi desktop yang dibuat pakai Python, Pandas, dan Tkinter sebagai hadiah perpisahan magang di PT Kasoem. Memecah data Excel pelanggan per tanggal lahir (1-31), merapikan nomor HP, dan mengekspor CSV siap pakai untuk Qiscus di segmen Hearing dan Vision.",
       tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
@@ -490,7 +490,7 @@ const idProfile: ProfileData = {
     {
       name: "mikinoshibi",
       subtitle: "Website Pribadi About Me & CV",
-      type: "Project Pribadi · Static Site",
+      type: "Proyek Pribadi · Static Site",
       description:
         "Website pribadi About Me dan CV saya (iya, yang lagi kamu lihat sekarang ini!), dibuat pakai SvelteKit dengan gaya dark terminal minimalis.",
       tags: ["SvelteKit", "Svelte 5", "TypeScript", "Vite", "Vercel"],
@@ -501,7 +501,7 @@ const idProfile: ProfileData = {
     {
       name: "Wildan Portfolio",
       subtitle: "Editorial Assurance Dossier",
-      type: "Project Klien · WebAssembly",
+      type: "Proyek Klien · WebAssembly",
       description:
         "Website portofolio pribadi dan editorial assurance dossier untuk Wildan Musyafa Hadzami, CTT, CPTT, dibangun menggunakan Rust, WebAssembly, dan TypeScript.",
       tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
@@ -512,7 +512,7 @@ const idProfile: ProfileData = {
     {
       name: "Studyplan App",
       subtitle: "Versi Aplikasi Native dari Studyplan",
-      type: "Project Pribadi · Tauri v2",
+      type: "Proyek Pribadi · Tauri v2",
       description:
         "Pengembangan Studyplan versi aplikasi native yang ringan menggunakan Tauri v2, React 19, Tailwind CSS v4, dan Dexie (IndexedDB) untuk manajemen tugas akademik offline-first lengkap dengan notifikasi native.",
       tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
@@ -536,12 +536,12 @@ const idProfile: ProfileData = {
     nav: {
       about: "0x00 Tentang",
       experience: "0x01 Pengalaman",
-      projects: "0x02 Project",
+      projects: "0x02 Proyek",
       certs: "0x03 Sertifikat",
       contact: "0x04 Kontak"
     },
     hero: {
-      viewProjects: "Lihat Project",
+      viewProjects: "Lihat Proyek",
       experience: "Pengalaman",
       github: "GitHub",
       contact: "Kontak"
@@ -549,7 +549,7 @@ const idProfile: ProfileData = {
     sections: {
       about: "Tentang Saya",
       experience: "Pengalaman Kerja",
-      projects: "Project Pilihan",
+      projects: "Proyek Pilihan",
       publications: "// publikasi",
       certifications: "Sertifikasi",
       contact: "Kontak & Sosmed"
