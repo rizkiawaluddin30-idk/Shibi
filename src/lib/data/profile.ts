@@ -174,18 +174,19 @@ const enProfile: ProfileData = {
   githubUrl: "https://github.com/rizkiawaluddin30-idk",
   avatar: {
     src: "/images/avatar.jpg",
-    alt: "Ahmad Rizki Awaluddin back in high school, cosplaying Gojo Satoru with a face mask",
-    caption: "High school throwback, cosplaying Gojo Satoru with a face mask"
+    alt: "Ahmad Rizki Awaluddin (Miki)",
+    caption: "Ahmad Rizki Awaluddin (Miki)"
   },
   quickFacts: [
     { key: "name", value: "Ahmad Rizki Awaluddin" },
     { key: "alias", value: "Rizki / Miki" },
     { key: "status", value: "Final-Year Student" },
+    { key: "campus", value: "UPN Veteran Jakarta (Information Systems)" },
     { key: "focus", value: "Full-Stack Development" },
     { key: "location", value: "Bintaro, South Tangerang" }
   ],
   aboutParagraphs: [
-    "Hey, I'm Ahmad Rizki Awaluddin, usually called Rizki, though you can also call me Miki. The nickname comes from my childhood, when my osananajimi kept mispronouncing \"Rizki\". I'm currently a final-year university student based in Bintaro, South Tangerang (Jakarta's finest satellite city), with a strong passion for Full-Stack Development.",
+    "Hey, I'm Ahmad Rizki Awaluddin, usually called Rizki, though you can also call me Miki. The nickname comes from my childhood, when my osananajimi kept mispronouncing \"Rizki\". I'm currently a final-year undergraduate student majoring in Information Systems (S1) at UPN Veteran Jakarta, based in Bintaro, South Tangerang (Jakarta's finest satellite city), with a strong passion for Full-Stack Development.",
     "Outside of coding, I love gaming, especially Genshin Impact (yep, UID 800, an active Day-1 player!). That hobby also got me into running casual gaming livestreams on TikTok, even when the viewer count is a grand total of 0. I'm also a huge J-Pop fan, particularly back number, their songs hit way too close to home and feel like the soundtrack of my life.",
     "That said, I'm still a student trying to survive and break into the professional world, so lately I've been spending far less time on those hobbies and way more time staring at lines of code in VS Code and research documents in Word."
   ],
@@ -380,18 +381,19 @@ const idProfile: ProfileData = {
     "Mahasiswa semester akhir yang lagi fokus bangun fondasi sebagai Full-Stack Developer, sambil sesekali main game dan dengerin J-Pop di sela-sela ngoding.",
   avatar: {
     src: "/images/avatar.jpg",
-    alt: "Ahmad Rizki Awaluddin waktu SMA, cosplay Gojo Satoru pakai masker",
-    caption: "Kenangan SMA, cosplay Gojo Satoru pakai masker"
+    alt: "Ahmad Rizki Awaluddin (Miki)",
+    caption: "Ahmad Rizki Awaluddin (Miki)"
   },
   quickFacts: [
     { key: "name", value: "Ahmad Rizki Awaluddin" },
     { key: "alias", value: "Rizki / Miki" },
     { key: "status", value: "Mahasiswa Semester Akhir" },
+    { key: "campus", value: "UPN Veteran Jakarta (S1 Sistem Informasi)" },
     { key: "focus", value: "Full-Stack Development" },
     { key: "location", value: "Bintaro, Tangerang Selatan" }
   ],
   aboutParagraphs: [
-    "Kenalin, saya Ahmad Rizki Awaluddin, biasa dipanggil Rizki, tapi kamu juga bisa panggil saya Miki. Nama Miki itu diambil dari masa kecil saya karena osananajimi saya dulu salah pronounce nama \"Rizki\". Sekarang saya mahasiswa semester akhir yang berdomisili di Bintaro, Tangerang Selatan (kota satelit Jakarta terbaik), dengan passion besar di dunia Full-Stack Development.",
+    "Kenalin, saya Ahmad Rizki Awaluddin, biasa dipanggil Rizki, tapi kamu juga bisa panggil saya Miki. Nama Miki itu diambil dari masa kecil saya karena osananajimi saya dulu salah pronounce nama \"Rizki\". Sekarang saya mahasiswa semester akhir S1 Sistem Informasi di UPN Veteran Jakarta, berdomisili di Bintaro, Tangerang Selatan (kota satelit Jakarta terbaik), dengan passion besar di dunia Full-Stack Development.",
     "Di luar ngoding, saya suka banget main game, terutama Genshin Impact (UID saya 800 loh, pemain aktif sejak Day 1 sampai sekarang!). Dari hobi main game itu, saya juga sempat mulai gaming live stream sederhana di TikTok, walau yang nonton kadang masih telur alias 0. Saya juga penikmat berat musik J-Pop, khususnya lagu-lagu back number karena rasanya selalu relate dan menggambarkan my kisah hidup saya.",
     "Tapi yah, di balik semua itu, saya tetap mahasiswa yang lagi berusaha survive dan masuk ke dunia profesional. Jadi akhir-akhir ini, waktu buat hobi tadi jauh lebih sedikit dibanding memandangi baris kode di VS Code dan dokumen penelitian di Word."
   ],
@@ -577,18 +579,19 @@ const jaProfile: ProfileData = {
     "フルスタックエンジニアを目指して勉強中の大学最終学年です。コードを書く合間にゲームやJ-POPを楽しんでいます。",
   avatar: {
     src: "/images/avatar.jpg",
-    alt: "高校時代にマスクで五条悟のコスプレをしたAhmad Rizki Awaluddin",
-    caption: "高校時代の思い出、マスクで五条悟コスプレ"
+    alt: "Ahmad Rizki Awaluddin (Miki)",
+    caption: "Ahmad Rizki Awaluddin (Miki)"
   },
   quickFacts: [
     { key: "name", value: "Ahmad Rizki Awaluddin" },
     { key: "alias", value: "Rizki / Miki (ミキ)" },
     { key: "status", value: "大学最終学年" },
+    { key: "campus", value: "UPN Veteran Jakarta（情報システム学科）" },
     { key: "focus", value: "フルスタック開発" },
     { key: "location", value: "ビンタロ、南タンゲラン" }
   ],
   aboutParagraphs: [
-    "はじめまして、Ahmad Rizki Awaluddin（リズキ）です。気軽に「ミキ」と呼んでください。小さい頃、幼馴染（osananajimi）が「リズキ」をうまく発音できなかったのが由来なんです。今はジャカルタ近郊のビンタロ（南タンゲラン）に住む大学最終学年で、フルスタック開発に夢中です。",
+    "はじめまして、Ahmad Rizki Awaluddin（リズキ）です。気軽に「ミキ」と呼んでください。小さい頃、幼馴染（osananajimi）が「リズキ」をうまく発音できなかったのが由来なんです。今はUPN Veteran Jakartaの情報システム学科（S1）に在籍する大学最終学年で、ジャカルタ近郊のビンタロ（南タンゲラン）を拠点にフルスタック開発に夢中です。",
     "コーディング以外の時間はゲームが大好きで、特に原神（Genshin Impact）はUID 800番台でリリース初日からずっと遊んでいます。その流れでTikTokのゲーム配信もゆるく始めました（視聴者が0人の日もありますが、気にせず楽しんでいます）。J-POPも大好きで、特にback numberの曲は自分の人生みたいでよく聴いています。",
     "とはいえ今はプロの世界に向けて頑張る時期なので、最近は趣味の時間よりVS Codeのコードや研究論文のWord画面を見つめている時間の方がずっと長くなっています。"
   ],

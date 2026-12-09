@@ -102,7 +102,7 @@
     aspect-ratio: 1 / 1;
     border-radius: 50%;
     object-fit: cover;
-    object-position: 50% 52%;
+    object-position: 50% 42%;
     border: 2px solid var(--arctic-fg);
     box-shadow: 0 0 20px rgba(125, 211, 252, 0.14);
     flex-shrink: 0;
