@@ -4,21 +4,6 @@
   import TerminalWindow from "./TerminalWindow.svelte";
 
   const p = $derived(getProfile(lang.current));
-  let copiedLabel = $state<string | null>(null);
-
-  async function copyText(label: string, value: string) {
-    try {
-      await navigator.clipboard.writeText(value);
-      copiedLabel = label;
-      setTimeout(() => {
-        if (copiedLabel === label) {
-          copiedLabel = null;
-        }
-      }, 1800);
-    } catch {
-      // Clipboard API may be unavailable in non-secure contexts
-    }
-  }
 </script>
 
 <section id="contact" class="section">
@@ -48,16 +33,6 @@
                 </a>
               {:else}
                 <span class="contact-plain">{item.handle}</span>
-              {/if}
-
-              {#if item.copyValue}
-                <button
-                  type="button"
-                  class="copy-btn"
-                  onclick={() => copyText(item.label, item.copyValue!)}
-                >
-                  {copiedLabel === item.label ? p.ui.contact.copied : p.ui.contact.copy}
-                </button>
               {/if}
             </div>
           {/each}
@@ -118,25 +93,5 @@
 
   .contact-plain {
     color: var(--arctic-text);
-  }
-
-  .copy-btn {
-    margin-left: auto;
-    padding: 3px 10px;
-    font-family: var(--font-mono);
-    font-size: 0.74rem;
-    color: var(--arctic-prim);
-    background-color: rgba(12, 19, 19, 0.5);
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    cursor: pointer;
-    transition:
-      color 0.18s ease,
-      border-color 0.18s ease;
-  }
-
-  .copy-btn:hover {
-    color: var(--arctic-text);
-    border-color: var(--arctic-prim);
   }
 </style>

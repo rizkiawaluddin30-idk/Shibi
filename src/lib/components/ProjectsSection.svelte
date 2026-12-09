@@ -12,44 +12,57 @@
     <div class="projects-grid">
       {#each p.projects as project}
         <article class="project-card">
-          <div class="project-top">
-            <span class="project-type">{project.type}</span>
-            <h3 class="project-name">{project.name}</h3>
-            <p class="project-subtitle">{project.subtitle}</p>
-          </div>
+          {#if project.image}
+            <div class="project-banner-wrap">
+              <img
+                src={project.image}
+                alt={`${project.name} preview`}
+                class="project-banner"
+                loading="lazy"
+              />
+            </div>
+          {/if}
 
-          <p class="project-desc">{project.description}</p>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-type">{project.type}</span>
+              <h3 class="project-name">{project.name}</h3>
+              <p class="project-subtitle">{project.subtitle}</p>
+            </div>
 
-          <div class="project-tags">
-            {#each project.tags as tag}
-              <span class="tag">{tag}</span>
-            {/each}
-          </div>
+            <p class="project-desc">{project.description}</p>
 
-          <div class="project-links">
-            {#if project.repoUrl}
-              <a
-                href={project.repoUrl}
-                target="_blank"
-                rel="noreferrer"
-                class="proj-link primary"
-              >
-                {p.ui.projects.repo} &nearr;
-              </a>
-            {/if}
-            {#if project.demoUrl}
-              <a
-                href={project.demoUrl}
-                target="_blank"
-                rel="noreferrer"
-                class="proj-link"
-              >
-                {p.ui.projects.demo} &nearr;
-              </a>
-            {/if}
-            {#if !project.repoUrl && !project.demoUrl}
-              <span class="internal-badge">Internal Tool · PT Kasoem</span>
-            {/if}
+            <div class="project-tags">
+              {#each project.tags as tag}
+                <span class="tag">{tag}</span>
+              {/each}
+            </div>
+
+            <div class="project-links">
+              {#if project.repoUrl}
+                <a
+                  href={project.repoUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  class="proj-link primary"
+                >
+                  {p.ui.projects.repo} &nearr;
+                </a>
+              {/if}
+              {#if project.demoUrl}
+                <a
+                  href={project.demoUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  class="proj-link"
+                >
+                  {p.ui.projects.demo} &nearr;
+                </a>
+              {/if}
+              {#if !project.repoUrl && !project.demoUrl}
+                <span class="internal-badge">Internal Tool · PT Kasoem</span>
+              {/if}
+            </div>
           </div>
         </article>
       {/each}
@@ -102,10 +115,37 @@
     background-color: var(--arctic-bg);
     border: 1px solid var(--border);
     border-radius: 6px;
-    padding: 24px;
+    overflow: hidden;
     transition:
       transform 0.2s ease,
       border-color 0.2s ease;
+  }
+
+  .project-banner-wrap {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+    background-color: #0c1313;
+  }
+
+  .project-banner {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+  }
+
+  .project-card:hover .project-banner {
+    transform: scale(1.03);
+  }
+
+  .project-body {
+    padding: 20px 22px 22px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
   }
 
   .project-card:nth-child(4):nth-last-child(2) {

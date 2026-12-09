@@ -14,6 +14,7 @@ export interface ExperienceItem {
   company: string;
   period: string;
   status?: string;
+  logo?: string;
   location?: string;
   summary: string;
   highlightLabel?: string;
@@ -27,6 +28,7 @@ export interface ProjectItem {
   type: string;
   description: string;
   tags: string[];
+  image?: string;
   repoUrl?: string;
   demoUrl?: string;
 }
@@ -225,6 +227,7 @@ const enProfile: ProfileData = {
       company: "PT Kasoem Vision Care",
       period: "Dec 2026 - Unknown",
       status: "Coming Soon",
+      logo: "/images/logos/kasoem-vision-care.jpg",
       summary:
         "Returning to PT Kasoem, this time specifically at PT Kasoem Vision Care in the Finance division with a clear engineering mission for both R&D and my undergraduate thesis.",
       highlightLabel: "Upcoming System",
@@ -236,6 +239,7 @@ const enProfile: ProfileData = {
       role: "CRM Marketing Intern",
       company: "PT Kasoem",
       period: "Aug 2025 - Dec 2025",
+      logo: "/images/logos/kasoem-group.jpg",
       summary:
         "Interned in the Marketing division (CRM team) back when I was still figuring out my career path. Day-to-day work revolved around crunching hundreds of thousands of customer rows in Excel for marketing needs, definitely not your typical developer role.",
       highlightLabel: "Late-Game Comeback",
@@ -267,6 +271,7 @@ const enProfile: ProfileData = {
       description:
         "A full-stack academic task management web app that automatically calculates priority scores (0-100) based on deadline urgency, workload, difficulty, and academic weight.",
       tags: ["React 19", "Vite", "Tailwind CSS v4", "Express.js", "MySQL"],
+      image: "/images/projects/studyplan-web.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/studyplan",
       demoUrl: "https://studyplan.cloud"
     },
@@ -277,6 +282,7 @@ const enProfile: ProfileData = {
       description:
         "A desktop automation app built with Python, Pandas, and Tkinter as a farewell gift during my PT Kasoem internship. Splits customer Excel sheets by birth date (1-31), normalizes phone numbers, and exports Qiscus-ready CSVs across Hearing and Vision customer segments.",
       tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
+      image: "/images/projects/bdsorter.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
     },
     {
@@ -286,6 +292,7 @@ const enProfile: ProfileData = {
       description:
         "My personal About Me and CV website (yes, the one you're looking at right now!), built with SvelteKit and a dark terminal-minimalist aesthetic.",
       tags: ["SvelteKit", "Svelte 5", "TypeScript", "Vite", "Vercel"],
+      image: "/images/projects/mikinoshibi.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/shibi",
       demoUrl: "https://amiki.my.id"
     },
@@ -296,6 +303,7 @@ const enProfile: ProfileData = {
       description:
         "A custom personal portfolio and editorial assurance dossier built for Wildan Musyafa Hadzami, CTT, CPTT, powered by Rust, WebAssembly, and TypeScript.",
       tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
+      image: "/images/projects/wildan-portfolio.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
       demoUrl: "https://porto-wildan-dusky.vercel.app"
     },
@@ -306,6 +314,7 @@ const enProfile: ProfileData = {
       description:
         "A lightweight native app evolution of Studyplan built with Tauri v2, React 19, Tailwind CSS v4, and Dexie (IndexedDB) for offline-first academic task tracking with native notifications.",
       tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
+      image: "/images/projects/studyplan-app.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     }
   ],
@@ -416,6 +425,7 @@ const idProfile: ProfileData = {
       company: "PT Kasoem Vision Care",
       period: "Des 2026 - Unknown",
       status: "Segera",
+      logo: "/images/logos/kasoem-vision-care.jpg",
       summary:
         "Kembali magang di PT Kasoem, kali ini khusus di PT Kasoem Vision Care pada divisi Finance dengan misi yang jelas untuk penelitian R&D sekaligus penyusunan skripsi.",
       highlightLabel: "Sistem yang Dibangun",
@@ -427,6 +437,7 @@ const idProfile: ProfileData = {
       role: "Magang CRM Marketing",
       company: "PT Kasoem",
       period: "Agu 2025 - Des 2025",
+      logo: "/images/logos/kasoem-group.jpg",
       summary:
         "Magang di divisi Marketing bagian CRM waktu masih mencari arah karir. Kerjaan sehari-hari berkutat mengolah ratusan ribu baris data pelanggan di Excel untuk kebutuhan marketing, jauh dari kerjaan developer pada umumnya.",
       highlightLabel: "Comeback di Akhir Magang",
@@ -458,6 +469,7 @@ const idProfile: ProfileData = {
       description:
         "Aplikasi web manajemen tugas akademik yang menghitung skor prioritas otomatis (0-100) berdasarkan urgensi deadline, beban kerja, tingkat kesulitan, dan bobot akademik.",
       tags: ["React 19", "Vite", "Tailwind CSS v4", "Express.js", "MySQL"],
+      image: "/images/projects/studyplan-web.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/studyplan",
       demoUrl: "https://studyplan.cloud"
     },
@@ -468,6 +480,7 @@ const idProfile: ProfileData = {
       description:
         "Aplikasi desktop yang dibuat pakai Python, Pandas, dan Tkinter sebagai hadiah perpisahan magang di PT Kasoem. Memecah data Excel pelanggan per tanggal lahir (1-31), merapikan nomor HP, dan mengekspor CSV siap pakai untuk Qiscus di segmen Hearing dan Vision.",
       tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
+      image: "/images/projects/bdsorter.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
     },
     {
@@ -477,6 +490,7 @@ const idProfile: ProfileData = {
       description:
         "Website pribadi About Me dan CV saya (iya, yang lagi kamu lihat sekarang ini!), dibuat pakai SvelteKit dengan gaya dark terminal minimalis.",
       tags: ["SvelteKit", "Svelte 5", "TypeScript", "Vite", "Vercel"],
+      image: "/images/projects/mikinoshibi.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/shibi",
       demoUrl: "https://amiki.my.id"
     },
@@ -487,6 +501,7 @@ const idProfile: ProfileData = {
       description:
         "Website portofolio pribadi dan editorial assurance dossier untuk Wildan Musyafa Hadzami, CTT, CPTT, dibangun menggunakan Rust, WebAssembly, dan TypeScript.",
       tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
+      image: "/images/projects/wildan-portfolio.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
       demoUrl: "https://porto-wildan-dusky.vercel.app"
     },
@@ -497,6 +512,7 @@ const idProfile: ProfileData = {
       description:
         "Pengembangan Studyplan versi aplikasi native yang ringan menggunakan Tauri v2, React 19, Tailwind CSS v4, dan Dexie (IndexedDB) untuk manajemen tugas akademik offline-first lengkap dengan notifikasi native.",
       tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
+      image: "/images/projects/studyplan-app.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     }
   ],
@@ -606,6 +622,7 @@ const jaProfile: ProfileData = {
       company: "PT Kasoem Vision Care",
       period: "2026年12月 - 未定",
       status: "近日予定",
+      logo: "/images/logos/kasoem-vision-care.jpg",
       summary:
         "再びPT Kasoemでインターンに参加します。今回はPT Kasoem Vision Careのファイナンス部門で、R&Dと卒業論文の両方を兼ねた明確な開発ミッションに取り組む予定です。",
       highlightLabel: "開発予定システム",
@@ -617,6 +634,7 @@ const jaProfile: ProfileData = {
       role: "CRMマーケティング・インターン",
       company: "PT Kasoem",
       period: "2025年8月 - 2025年12月",
+      logo: "/images/logos/kasoem-group.jpg",
       summary:
         "まだキャリアの方向性を探っていた時期にCRMマーケティング部門でインターンをしました。日々の業務はExcelで数十万行の顧客データを処理することで、いわゆる開発者の仕事とは少し違う環境でした。",
       highlightLabel: "終盤のカムバック",
@@ -648,6 +666,7 @@ const jaProfile: ProfileData = {
       description:
         "締切の緊急度、作業量、難易度、単位の重要度から優先度スコア（0〜100）を自動計算するフルスタックのタスク管理Webアプリです。",
       tags: ["React 19", "Vite", "Tailwind CSS v4", "Express.js", "MySQL"],
+      image: "/images/projects/studyplan-web.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/studyplan",
       demoUrl: "https://studyplan.cloud"
     },
@@ -658,6 +677,7 @@ const jaProfile: ProfileData = {
       description:
         "PT Kasoemのインターンお別れギフトとしてPython・Pandas・Tkinterで開発したデスクトップアプリ。誕生日（1〜31日）ごとに顧客Excelを分割し、電話番号を正規化してQiscus用CSVを出力します。",
       tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
+      image: "/images/projects/bdsorter.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
     },
     {
@@ -667,6 +687,7 @@ const jaProfile: ProfileData = {
       description:
         "今ご覧いただいているこのポートフォリオ＆CVサイトです。SvelteKitとダークターミナル風のミニマルデザインで作りました。",
       tags: ["SvelteKit", "Svelte 5", "TypeScript", "Vite", "Vercel"],
+      image: "/images/projects/mikinoshibi.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/shibi",
       demoUrl: "https://amiki.my.id"
     },
@@ -677,6 +698,7 @@ const jaProfile: ProfileData = {
       description:
         "Wildan Musyafa Hadzami, CTT, CPTT向けに制作した個人ポートフォリオ＆エディトリアル・アシュアランス・ドシエ。Rust・WebAssembly・TypeScriptで構築しています。",
       tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
+      image: "/images/projects/wildan-portfolio.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
       demoUrl: "https://porto-wildan-dusky.vercel.app"
     },
@@ -687,6 +709,7 @@ const jaProfile: ProfileData = {
       description:
         "Tauri v2・React 19・Tailwind CSS v4・Dexie（IndexedDB）で開発したStudyplanの軽量ネイティブアプリ版。オフライン対応とネイティブ通知で学術タスクを管理できます。",
       tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
+      image: "/images/projects/studyplan-app.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     }
   ],

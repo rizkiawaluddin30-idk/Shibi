@@ -12,15 +12,23 @@
     <div class="timeline">
       {#each p.experiences as exp}
         <article class="exp-card">
-          <div class="exp-meta">
-            <span class="exp-period">{exp.period}</span>
-            <span class="exp-company">{exp.company}</span>
-            {#if exp.status}
-              <span class="exp-status">{exp.status}</span>
+          <div class="exp-header">
+            {#if exp.logo}
+              <div class="exp-logo">
+                <img src={exp.logo} alt={exp.company} class="exp-logo-img" />
+              </div>
             {/if}
+            <div class="exp-title-group">
+              <div class="exp-meta">
+                <span class="exp-period">{exp.period}</span>
+                <span class="exp-company">{exp.company}</span>
+                {#if exp.status}
+                  <span class="exp-status">{exp.status}</span>
+                {/if}
+              </div>
+              <h3 class="exp-role">{exp.role}</h3>
+            </div>
           </div>
-
-          <h3 class="exp-role">{exp.role}</h3>
           <p class="exp-summary">{exp.summary}</p>
 
           {#if exp.highlight}
@@ -72,12 +80,43 @@
     border: 2px solid var(--bg);
   }
 
+  .exp-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 14px;
+  }
+
+  .exp-logo {
+    width: 52px;
+    height: 52px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 5px;
+    border: 1px solid var(--border);
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .exp-logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .exp-title-group {
+    min-width: 0;
+  }
+
   .exp-meta {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 12px;
-    margin-bottom: 8px;
+    margin-bottom: 4px;
     font-family: var(--font-mono);
     font-size: 0.8rem;
   }
@@ -100,7 +139,7 @@
   }
 
   .exp-role {
-    margin: 0 0 12px;
+    margin: 0;
     font-size: 1.25rem;
     font-weight: 500;
     color: var(--arctic-text);
