@@ -1,13 +1,16 @@
 <script lang="ts">
-  import { profile } from "$lib/data/profile";
+  import { lang } from "$lib/stores/lang.svelte";
+  import { getProfile } from "$lib/data/profile";
+
+  const p = $derived(getProfile(lang.current));
 </script>
 
 <section id="experience" class="section">
   <div class="container">
-    <h2 class="section-header"><span class="hex">0x01</span>- Work Experience</h2>
+    <h2 class="section-header"><span class="hex">0x01</span>- {p.ui.sections.experience}</h2>
 
     <div class="timeline">
-      {#each profile.experiences as exp}
+      {#each p.experiences as exp}
         <article class="exp-card">
           <div class="exp-meta">
             <span class="exp-period">{exp.period}</span>

@@ -1,10 +1,7 @@
+import type { Locale } from "$lib/stores/lang.svelte";
+
 /**
- * Centralized portfolio / CV data for Ahmad Rizki Awaluddin (Rizki / Miki).
- *
- * How to update:
- * - Add new GitHub projects or contributions to the `projects` array below.
- * - Add new work experiences to `experiences`.
- * - Update skills in `skills`, or add new certificates to `certifications`.
+ * Centralized multilingual portfolio / CV data for Ahmad Rizki Awaluddin (Rizki / Miki).
  */
 
 export interface SkillGroup {
@@ -59,6 +56,44 @@ export interface SocialLink {
   copyValue?: string;
 }
 
+export interface UiStrings {
+  nav: {
+    about: string;
+    experience: string;
+    projects: string;
+    certs: string;
+    contact: string;
+  };
+  hero: {
+    viewProjects: string;
+    experience: string;
+    github: string;
+    contact: string;
+  };
+  sections: {
+    about: string;
+    experience: string;
+    projects: string;
+    publications: string;
+    certifications: string;
+    contact: string;
+  };
+  projects: {
+    repo: string;
+    demo: string;
+    readPaper: string;
+  };
+  certs: {
+    preview: string;
+    verifyCredly: string;
+    closeModal: string;
+  };
+  contact: {
+    copy: string;
+    copied: string;
+  };
+}
+
 export interface ProfileData {
   fullName: string;
   nickname: string;
@@ -82,9 +117,49 @@ export interface ProfileData {
   projects: ProjectItem[];
   publications: PublicationItem[];
   contacts: SocialLink[];
+  ui: UiStrings;
 }
 
-export const profile: ProfileData = {
+const sharedContacts: SocialLink[] = [
+  {
+    label: "Email",
+    handle: "rizkiawaluddin30@gmail.com",
+    url: "mailto:rizkiawaluddin30@gmail.com",
+    copyValue: "rizkiawaluddin30@gmail.com"
+  },
+  {
+    label: "GitHub",
+    handle: "@rizkiawaluddin30-idk",
+    url: "https://github.com/rizkiawaluddin30-idk"
+  },
+  {
+    label: "LinkedIn",
+    handle: "in/rizkiawaluddin",
+    url: "https://www.linkedin.com/in/rizkiawaluddin/"
+  },
+  {
+    label: "Discord",
+    handle: "@laufey_666",
+    copyValue: "@laufey_666"
+  },
+  {
+    label: "TikTok",
+    handle: "@rzki9820",
+    url: "https://www.tiktok.com/@rzki9820"
+  },
+  {
+    label: "Instagram",
+    handle: "@rzki9820",
+    url: "https://www.instagram.com/rzki9820"
+  },
+  {
+    label: "YouTube",
+    handle: "@rzki9820",
+    url: "https://www.youtube.com/@rzki9820"
+  }
+];
+
+const enProfile: ProfileData = {
   fullName: "Ahmad Rizki Awaluddin",
   nickname: "Rizki",
   alias: "Miki",
@@ -116,6 +191,7 @@ export const profile: ProfileData = {
     {
       category: "core_stack",
       items: [
+        "TypeScript",
         "Tailwind CSS",
         "Bootstrap 5",
         "React & Vite",
@@ -128,6 +204,8 @@ export const profile: ProfileData = {
       category: "currently_learning",
       items: [
         "Svelte & SvelteKit (used in this site!)",
+        "Rust",
+        "WebAssembly",
         "Vue.js",
         "CodeIgniter",
         "Django",
@@ -234,42 +312,414 @@ export const profile: ProfileData = {
       url: "https://www.researchgate.net/publication/386853598_Perancangan_Desain_Antarmuka_Pada_Aplikasi_Job_Quest_User_Interface_Design_On_Job_Quest_Application"
     }
   ],
-  contacts: [
-    {
-      label: "Email",
-      handle: "rizkiawaluddin30@gmail.com",
-      url: "mailto:rizkiawaluddin30@gmail.com",
-      copyValue: "rizkiawaluddin30@gmail.com"
+  contacts: sharedContacts,
+  ui: {
+    nav: {
+      about: "0x00 About",
+      experience: "0x01 Experience",
+      projects: "0x02 Projects",
+      certs: "0x03 Certs",
+      contact: "0x04 Contact"
     },
-    {
-      label: "GitHub",
-      handle: "@rizkiawaluddin30-idk",
-      url: "https://github.com/rizkiawaluddin30-idk"
+    hero: {
+      viewProjects: "View Projects",
+      experience: "Experience",
+      github: "GitHub",
+      contact: "Contact"
     },
-    {
-      label: "LinkedIn",
-      handle: "in/rizkiawaluddin",
-      url: "https://www.linkedin.com/in/rizkiawaluddin/"
+    sections: {
+      about: "About Me",
+      experience: "Work Experience",
+      projects: "Selected Projects",
+      publications: "// publications",
+      certifications: "Certifications",
+      contact: "Contact & Socials"
     },
-    {
-      label: "Discord",
-      handle: "@laufey_666",
-      copyValue: "@laufey_666"
+    projects: {
+      repo: "GitHub Repo",
+      demo: "Live Demo",
+      readPaper: "Read on ResearchGate"
     },
-    {
-      label: "TikTok",
-      handle: "@rzki9820",
-      url: "https://www.tiktok.com/@rzki9820"
+    certs: {
+      preview: "Preview",
+      verifyCredly: "Verify on Credly",
+      closeModal: "Close [ESC]"
     },
-    {
-      label: "Instagram",
-      handle: "@rzki9820",
-      url: "https://www.instagram.com/rzki9820"
-    },
-    {
-      label: "YouTube",
-      handle: "@rzki9820",
-      url: "https://www.youtube.com/@rzki9820"
+    contact: {
+      copy: "Copy",
+      copied: "Copied!"
     }
-  ]
+  }
 };
+
+const idProfile: ProfileData = {
+  ...enProfile,
+  role: "Mahasiswa Semester Akhir · Calon Full-Stack Developer",
+  location: "Bintaro, Tangerang Selatan",
+  locationTagline: "Kota satelit Jakarta terbaik",
+  greeting: "Halo, Miki di sini.",
+  heroSummary:
+    "Mahasiswa semester akhir yang lagi fokus bangun fondasi sebagai Full-Stack Developer, sambil sesekali main game dan dengerin J-Pop di sela-sela ngoding.",
+  avatar: {
+    src: "/images/avatar.jpg",
+    alt: "Ahmad Rizki Awaluddin waktu SMA, cosplay Gojo Satoru pakai masker",
+    caption: "Kenangan SMA, cosplay Gojo Satoru pakai masker"
+  },
+  quickFacts: [
+    { key: "name", value: "Ahmad Rizki Awaluddin" },
+    { key: "alias", value: "Rizki / Miki" },
+    { key: "status", value: "Mahasiswa Semester Akhir" },
+    { key: "focus", value: "Full-Stack Development" },
+    { key: "location", value: "Bintaro, Tangerang Selatan" }
+  ],
+  aboutParagraphs: [
+    "Kenalin, saya Ahmad Rizki Awaluddin, biasa dipanggil Rizki, tapi kamu juga bisa panggil saya Miki. Nama Miki itu diambil dari masa kecil saya karena osananajimi saya dulu salah pronounce nama \"Rizki\". Sekarang saya mahasiswa semester akhir yang berdomisili di Bintaro, Tangerang Selatan (kota satelit Jakarta terbaik), dengan passion besar di dunia Full-Stack Development.",
+    "Di luar ngoding, saya suka banget main game, terutama Genshin Impact (UID saya 800 loh, pemain aktif sejak Day 1 sampai sekarang!). Dari hobi main game itu, saya juga sempat mulai gaming live stream sederhana di TikTok, walau yang nonton kadang masih telur alias 0. Saya juga penikmat berat musik J-Pop, khususnya lagu-lagu back number karena rasanya selalu relate dan menggambarkan my kisah hidup saya.",
+    "Tapi yah, di balik semua itu, saya tetap mahasiswa yang lagi berusaha survive dan masuk ke dunia profesional. Jadi akhir-akhir ini, waktu buat hobi tadi jauh lebih sedikit dibanding memandangi baris kode di VS Code dan dokumen penelitian di Word."
+  ],
+  skills: [
+    {
+      category: "core_stack",
+      items: enProfile.skills[0].items
+    },
+    {
+      category: "currently_learning",
+      items: [
+        "Svelte & SvelteKit (dipakai di web ini!)",
+        "Rust",
+        "WebAssembly",
+        "Vue.js",
+        "CodeIgniter",
+        "Django",
+        "Flask",
+        "Ruby",
+        "Go Frameworks"
+      ]
+    },
+    {
+      category: "data_&_tools",
+      items: enProfile.skills[2].items
+    }
+  ],
+  experiences: [
+    {
+      role: "Magang Divisi Finance (R&D & Skripsi)",
+      company: "PT Kasoem Vision Care",
+      period: "Des 2026 - Unknown",
+      status: "Segera",
+      summary:
+        "Kembali magang di PT Kasoem, kali ini khusus di PT Kasoem Vision Care pada divisi Finance dengan misi yang jelas untuk penelitian R&D sekaligus penyusunan skripsi.",
+      highlightLabel: "Sistem yang Dibangun",
+      highlight:
+        "Membangun Sistem Informasi Pengajuan dan Monitoring Persetujuan Pengeluaran Operasional Berbasis Web pada PT Kasoem Vision Care.",
+      tags: ["Laravel", "Bootstrap 5", "Full-Stack Web", "R&D", "Skripsi"]
+    },
+    {
+      role: "Magang CRM Marketing",
+      company: "PT Kasoem",
+      period: "Agu 2025 - Des 2025",
+      summary:
+        "Magang di divisi Marketing bagian CRM waktu masih mencari arah karir. Kerjaan sehari-hari berkutat mengolah ratusan ribu baris data pelanggan di Excel untuk kebutuhan marketing, jauh dari kerjaan developer pada umumnya.",
+      highlightLabel: "Comeback di Akhir Magang",
+      highlight:
+        "Sebagai hadiah perpisahan di akhir magang, saya bikin aplikasi desktop pengolahan data pakai Python, Pandas, dan Tkinter supaya olah data Excel jadi jauh lebih cepat, gampang, dan akurat.",
+      tags: ["Python", "Pandas", "Tkinter", "Excel", "CRM Data"]
+    }
+  ],
+  certifications: [
+    {
+      title: "Sertifikat Magang MBKM Mandiri",
+      issuer: "PT Kasoem Internship",
+      issuedOn: "31 Des 2025",
+      image: "/images/kasoem-mbkm-cert.jpg"
+    },
+    {
+      title: "Data Classification and Summarization Using IBM Granite",
+      issuer: "IBM SkillsBuild",
+      issuedOn: "09 Okt 2025",
+      image: "/images/ibm-granite-cert.jpg",
+      verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
+    }
+  ],
+  projects: [
+    {
+      name: "Studyplan",
+      subtitle: "Sistem Manajemen & Prioritas Tugas Akademik Mahasiswa",
+      type: "Project Capstone · Full-Stack",
+      description:
+        "Aplikasi web manajemen tugas akademik yang menghitung skor prioritas otomatis (0-100) berdasarkan urgensi deadline, beban kerja, tingkat kesulitan, dan bobot akademik.",
+      tags: ["React 19", "Vite", "Tailwind CSS v4", "Express.js", "MySQL"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/studyplan",
+      demoUrl: "https://studyplan.cloud"
+    },
+    {
+      name: "BDSorter",
+      subtitle: "Aplikasi Pemilah Excel Ulang Tahun CRM ke CSV Qiscus",
+      type: "Project Magang · PT Kasoem",
+      description:
+        "Aplikasi desktop yang dibuat pakai Python, Pandas, dan Tkinter sebagai hadiah perpisahan magang di PT Kasoem. Memecah data Excel pelanggan per tanggal lahir (1-31), merapikan nomor HP, dan mengekspor CSV siap pakai untuk Qiscus di segmen Hearing dan Vision.",
+      tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
+    },
+    {
+      name: "mikinoshibi",
+      subtitle: "Website Pribadi About Me & CV",
+      type: "Project Pribadi · Static Site",
+      description:
+        "Website pribadi About Me dan CV saya (iya, yang lagi kamu lihat sekarang ini!), dibuat pakai SvelteKit dengan gaya dark terminal minimalis.",
+      tags: ["SvelteKit", "Svelte 5", "TypeScript", "Vite", "Vercel"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/shibi",
+      demoUrl: "https://amiki.my.id"
+    },
+    {
+      name: "Wildan Portfolio",
+      subtitle: "Editorial Assurance Dossier",
+      type: "Project Klien · WebAssembly",
+      description:
+        "Website portofolio pribadi dan editorial assurance dossier untuk Wildan Musyafa Hadzami, CTT, CPTT, dibangun menggunakan Rust, WebAssembly, dan TypeScript.",
+      tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
+      demoUrl: "https://porto-wildan-dusky.vercel.app"
+    }
+  ],
+  publications: [
+    {
+      title: "Perancangan Desain Antarmuka Pada Aplikasi Job Quest",
+      originalTitle: "User Interface Design on Job Quest Application",
+      field: "Human-Computer Interaction",
+      publisher: "ResearchGate",
+      description:
+        "Publikasi penelitian Human-Computer Interaction yang berfokus pada perancangan antarmuka yang intuitif dan ramah pengguna untuk aplikasi Job Quest.",
+      tags: ["HCI", "UI/UX Design", "Riset"],
+      url: "https://www.researchgate.net/publication/386853598_Perancangan_Desain_Antarmuka_Pada_Aplikasi_Job_Quest_User_Interface_Design_On_Job_Quest_Application"
+    }
+  ],
+  ui: {
+    nav: {
+      about: "0x00 Tentang",
+      experience: "0x01 Pengalaman",
+      projects: "0x02 Project",
+      certs: "0x03 Sertifikat",
+      contact: "0x04 Kontak"
+    },
+    hero: {
+      viewProjects: "Lihat Project",
+      experience: "Pengalaman",
+      github: "GitHub",
+      contact: "Kontak"
+    },
+    sections: {
+      about: "Tentang Saya",
+      experience: "Pengalaman Kerja",
+      projects: "Project Pilihan",
+      publications: "// publikasi",
+      certifications: "Sertifikasi",
+      contact: "Kontak & Sosmed"
+    },
+    projects: {
+      repo: "Repo GitHub",
+      demo: "Demo Live",
+      readPaper: "Baca di ResearchGate"
+    },
+    certs: {
+      preview: "Pratinjau",
+      verifyCredly: "Verifikasi di Credly",
+      closeModal: "Tutup [ESC]"
+    },
+    contact: {
+      copy: "Salin",
+      copied: "Tersalin!"
+    }
+  }
+};
+
+const jaProfile: ProfileData = {
+  ...enProfile,
+  role: "大学最終学年 · フルスタック志望",
+  location: "ビンタロ（南タンゲラン）",
+  locationTagline: "ジャカルタ近郊の街",
+  greeting: "こんにちは、ミキです。",
+  heroSummary:
+    "フルスタックエンジニアを目指して勉強中の大学最終学年です。コードを書く合間にゲームやJ-POPを楽しんでいます。",
+  avatar: {
+    src: "/images/avatar.jpg",
+    alt: "高校時代にマスクで五条悟のコスプレをしたAhmad Rizki Awaluddin",
+    caption: "高校時代の思い出、マスクで五条悟コスプレ"
+  },
+  quickFacts: [
+    { key: "name", value: "Ahmad Rizki Awaluddin" },
+    { key: "alias", value: "Rizki / Miki (ミキ)" },
+    { key: "status", value: "大学最終学年" },
+    { key: "focus", value: "フルスタック開発" },
+    { key: "location", value: "ビンタロ、南タンゲラン" }
+  ],
+  aboutParagraphs: [
+    "はじめまして、Ahmad Rizki Awaluddin（リズキ）です。気軽に「ミキ」と呼んでください。小さい頃、幼馴染（osananajimi）が「リズキ」をうまく発音できなかったのが由来なんです。今はジャカルタ近郊のビンタロ（南タンゲラン）に住む大学最終学年で、フルスタック開発に夢中です。",
+    "コーディング以外の時間はゲームが大好きで、特に原神（Genshin Impact）はUID 800番台でリリース初日からずっと遊んでいます。その流れでTikTokのゲーム配信もゆるく始めました（視聴者が0人の日もありますが、気にせず楽しんでいます）。J-POPも大好きで、特にback numberの曲は自分の人生みたいでよく聴いています。",
+    "とはいえ今はプロの世界に向けて頑張る時期なので、最近は趣味の時間よりVS Codeのコードや研究論文のWord画面を見つめている時間の方がずっと長くなっています。"
+  ],
+  skills: [
+    {
+      category: "core_stack",
+      items: enProfile.skills[0].items
+    },
+    {
+      category: "currently_learning",
+      items: [
+        "Svelte & SvelteKit (このサイトで使用!)",
+        "Rust",
+        "WebAssembly",
+        "Vue.js",
+        "CodeIgniter",
+        "Django",
+        "Flask",
+        "Ruby",
+        "Go Frameworks"
+      ]
+    },
+    {
+      category: "data_&_tools",
+      items: enProfile.skills[2].items
+    }
+  ],
+  experiences: [
+    {
+      role: "ファイナンス部門インターン（R&D・卒業論文）",
+      company: "PT Kasoem Vision Care",
+      period: "2026年12月 - 未定",
+      status: "近日予定",
+      summary:
+        "再びPT Kasoemでインターンに参加します。今回はPT Kasoem Vision Careのファイナンス部門で、R&Dと卒業論文の両方を兼ねた明確な開発ミッションに取り組む予定です。",
+      highlightLabel: "開発予定システム",
+      highlight:
+        "PT Kasoem Vision Care向けの「Webベース経費申請・承認モニタリング情報システム」を構築予定です。",
+      tags: ["Laravel", "Bootstrap 5", "Full-Stack Web", "R&D", "卒業論文"]
+    },
+    {
+      role: "CRMマーケティング・インターン",
+      company: "PT Kasoem",
+      period: "2025年8月 - 2025年12月",
+      summary:
+        "まだキャリアの方向性を探っていた時期にCRMマーケティング部門でインターンをしました。日々の業務はExcelで数十万行の顧客データを処理することで、いわゆる開発者の仕事とは少し違う環境でした。",
+      highlightLabel: "終盤のカムバック",
+      highlight:
+        "インターン最終盤のお別れギフトとして、Python・Pandas・TkinterでExcelデータ処理用のデスクトップアプリを開発し、チーム作業をより速く正確にしました。",
+      tags: ["Python", "Pandas", "Tkinter", "Excel", "CRM Data"]
+    }
+  ],
+  certifications: [
+    {
+      title: "MBKM Mandiri インターンシップ修了証",
+      issuer: "PT Kasoem Internship",
+      issuedOn: "2025年12月31日",
+      image: "/images/kasoem-mbkm-cert.jpg"
+    },
+    {
+      title: "Data Classification and Summarization Using IBM Granite",
+      issuer: "IBM SkillsBuild",
+      issuedOn: "2025年10月9日",
+      image: "/images/ibm-granite-cert.jpg",
+      verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
+    }
+  ],
+  projects: [
+    {
+      name: "Studyplan",
+      subtitle: "学生向け学術タスク管理・優先度算出システム",
+      type: "キャップストーン · Full-Stack",
+      description:
+        "締切の緊急度、作業量、難易度、単位の重要度から優先度スコア（0〜100）を自動計算するフルスタックのタスク管理Webアプリです。",
+      tags: ["React 19", "Vite", "Tailwind CSS v4", "Express.js", "MySQL"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/studyplan",
+      demoUrl: "https://studyplan.cloud"
+    },
+    {
+      name: "BDSorter",
+      subtitle: "CRM誕生日Excel→Qiscus用CSV自動仕分けツール",
+      type: "インターン制作 · PT Kasoem",
+      description:
+        "PT Kasoemのインターンお別れギフトとしてPython・Pandas・Tkinterで開発したデスクトップアプリ。誕生日（1〜31日）ごとに顧客Excelを分割し、電話番号を正規化してQiscus用CSVを出力します。",
+      tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
+    },
+    {
+      name: "mikinoshibi",
+      subtitle: "個人ポートフォリオ & CVサイト",
+      type: "個人制作 · Static Site",
+      description:
+        "今ご覧いただいているこのポートフォリオ＆CVサイトです。SvelteKitとダークターミナル風のミニマルデザインで作りました。",
+      tags: ["SvelteKit", "Svelte 5", "TypeScript", "Vite", "Vercel"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/shibi",
+      demoUrl: "https://amiki.my.id"
+    },
+    {
+      name: "Wildan Portfolio",
+      subtitle: "Editorial Assurance Dossier",
+      type: "クライアント制作 · WebAssembly",
+      description:
+        "Wildan Musyafa Hadzami, CTT, CPTT向けに制作した個人ポートフォリオ＆エディトリアル・アシュアランス・ドシエ。Rust・WebAssembly・TypeScriptで構築しています。",
+      tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
+      demoUrl: "https://porto-wildan-dusky.vercel.app"
+    }
+  ],
+  publications: [
+    {
+      title: "Job QuestアプリのUIデザイン設計",
+      originalTitle: "Perancangan Desain Antarmuka Pada Aplikasi Job Quest",
+      field: "ヒューマンコンピュータインタラクション (HCI)",
+      publisher: "ResearchGate",
+      description:
+        "Job Questアプリにおける直感的でユーザー中心のインターフェース設計に焦点を当てたHCI研究論文です。",
+      tags: ["HCI", "UI/UX Design", "研究"],
+      url: "https://www.researchgate.net/publication/386853598_Perancangan_Desain_Antarmuka_Pada_Aplikasi_Job_Quest_User_Interface_Design_On_Job_Quest_Application"
+    }
+  ],
+  ui: {
+    nav: {
+      about: "0x00 自己紹介",
+      experience: "0x01 経歴",
+      projects: "0x02 制作物",
+      certs: "0x03 資格",
+      contact: "0x04 連絡先"
+    },
+    hero: {
+      viewProjects: "制作物を見る",
+      experience: "経歴",
+      github: "GitHub",
+      contact: "連絡先"
+    },
+    sections: {
+      about: "自己紹介",
+      experience: "職歴・インターン",
+      projects: "主な制作物",
+      publications: "// 研究論文",
+      certifications: "資格・認定",
+      contact: "連絡先・SNS"
+    },
+    projects: {
+      repo: "GitHub",
+      demo: "デモを見る",
+      readPaper: "ResearchGateで読む"
+    },
+    certs: {
+      preview: "プレビュー",
+      verifyCredly: "Credlyで確認",
+      closeModal: "閉じる [ESC]"
+    },
+    contact: {
+      copy: "コピー",
+      copied: "コピー済み!"
+    }
+  }
+};
+
+export const profiles: Record<Locale, ProfileData> = {
+  en: enProfile,
+  id: idProfile,
+  ja: jaProfile
+};
+
+export function getProfile(locale: Locale): ProfileData {
+  return profiles[locale] ?? enProfile;
+}

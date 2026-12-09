@@ -1,11 +1,14 @@
 <script lang="ts">
-  import { profile } from "$lib/data/profile";
+  import { lang } from "$lib/stores/lang.svelte";
+  import { getProfile } from "$lib/data/profile";
+
+  const p = $derived(getProfile(lang.current));
   const year = new Date().getFullYear();
 </script>
 
 <footer class="footer">
   <div class="container footer-inner">
-    <span>&copy; {year} {profile.fullName}</span>
+    <span>&copy; {year} {p.fullName}</span>
   </div>
 </footer>
 

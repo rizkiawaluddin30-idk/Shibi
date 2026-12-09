@@ -1,11 +1,15 @@
 <script lang="ts">
-  const links = [
-    { href: "#about", label: "0x00 About" },
-    { href: "#experience", label: "0x01 Experience" },
-    { href: "#projects", label: "0x02 Projects" },
-    { href: "#certifications", label: "0x03 Certs" },
-    { href: "#contact", label: "0x04 Contact" }
-  ];
+  import { lang } from "$lib/stores/lang.svelte";
+  import { getProfile } from "$lib/data/profile";
+
+  const p = $derived(getProfile(lang.current));
+  const links = $derived([
+    { href: "#about", label: p.ui.nav.about },
+    { href: "#experience", label: p.ui.nav.experience },
+    { href: "#projects", label: p.ui.nav.projects },
+    { href: "#certifications", label: p.ui.nav.certs },
+    { href: "#contact", label: p.ui.nav.contact }
+  ]);
 </script>
 
 <header class="navbar">

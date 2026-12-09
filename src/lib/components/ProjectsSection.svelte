@@ -1,13 +1,16 @@
 <script lang="ts">
-  import { profile } from "$lib/data/profile";
+  import { lang } from "$lib/stores/lang.svelte";
+  import { getProfile } from "$lib/data/profile";
+
+  const p = $derived(getProfile(lang.current));
 </script>
 
 <section id="projects" class="section">
   <div class="container">
-    <h2 class="section-header"><span class="hex">0x02</span>- Selected Projects</h2>
+    <h2 class="section-header"><span class="hex">0x02</span>- {p.ui.sections.projects}</h2>
 
     <div class="projects-grid">
-      {#each profile.projects as project}
+      {#each p.projects as project}
         <article class="project-card">
           <div class="project-top">
             <span class="project-type">{project.type}</span>
@@ -31,7 +34,7 @@
                 rel="noreferrer"
                 class="proj-link primary"
               >
-                GitHub Repo &nearr;
+                {p.ui.projects.repo} &nearr;
               </a>
             {/if}
             {#if project.demoUrl}
@@ -41,7 +44,7 @@
                 rel="noreferrer"
                 class="proj-link"
               >
-                Live Demo &nearr;
+                {p.ui.projects.demo} &nearr;
               </a>
             {/if}
             {#if !project.repoUrl && !project.demoUrl}
@@ -52,11 +55,11 @@
       {/each}
     </div>
 
-    {#if profile.publications.length > 0}
+    {#if p.publications.length > 0}
       <div class="pub-section">
-        <h3 class="sub-heading">// publications</h3>
+        <h3 class="sub-heading">{p.ui.sections.publications}</h3>
         <div class="pub-list">
-          {#each profile.publications as pub}
+          {#each p.publications as pub}
             <article class="pub-card">
               <div class="pub-meta">{pub.field} · {pub.publisher}</div>
               <h4 class="pub-title">{pub.title}</h4>
@@ -74,7 +77,7 @@
                   rel="noreferrer"
                   class="proj-link primary"
                 >
-                  Read on ResearchGate &nearr;
+                  {p.ui.projects.readPaper} &nearr;
                 </a>
               </div>
             </article>

@@ -1,7 +1,9 @@
 <script lang="ts">
-  import { profile } from "$lib/data/profile";
+  import { lang } from "$lib/stores/lang.svelte";
+  import { getProfile } from "$lib/data/profile";
   import TerminalWindow from "./TerminalWindow.svelte";
 
+  const p = $derived(getProfile(lang.current));
   let copiedLabel = $state<string | null>(null);
 
   async function copyText(label: string, value: string) {
@@ -21,7 +23,7 @@
 
 <section id="contact" class="section">
   <div class="container">
-    <h2 class="section-header"><span class="hex">0x04</span>- Contact &amp; Socials</h2>
+    <h2 class="section-header"><span class="hex">0x04</span>- {p.ui.sections.contact}</h2>
 
     <div class="contact-wrap">
       <TerminalWindow title="contacts.sh">
@@ -30,7 +32,7 @@
         </div>
 
         <div class="contact-list">
-          {#each profile.contacts as item}
+          {#each p.contacts as item}
             <div class="contact-row">
               <span class="contact-label">{item.label}</span>
               <span class="contact-sep">:</span>
@@ -54,7 +56,7 @@
                   class="copy-btn"
                   onclick={() => copyText(item.label, item.copyValue!)}
                 >
-                  {copiedLabel === item.label ? "Copied!" : "Copy"}
+                  {copiedLabel === item.label ? p.ui.contact.copied : p.ui.contact.copy}
                 </button>
               {/if}
             </div>

@@ -1,11 +1,14 @@
 <script lang="ts">
-  import { profile } from "$lib/data/profile";
+  import { lang } from "$lib/stores/lang.svelte";
+  import { getProfile } from "$lib/data/profile";
   import TerminalWindow from "./TerminalWindow.svelte";
+  import LanguageSwitcher from "./LanguageSwitcher.svelte";
 
+  const p = $derived(getProfile(lang.current));
   let typedGreeting = $state("");
 
   $effect(() => {
-    const full = profile.greeting;
+    const full = p.greeting;
     let index = 0;
     typedGreeting = "";
 
@@ -27,27 +30,28 @@
     <div class="hero-left">
       <div class="hero-intro">
         <img
-          src={profile.avatar.src}
-          alt={profile.avatar.alt}
+          src={p.avatar.src}
+          alt={p.avatar.alt}
           class="avatar-img"
           width="124"
           height="124"
         />
         <div class="hero-copy">
-          <h1 class="hero-title" aria-label={profile.greeting}>
+          <h1 class="hero-title" aria-label={p.greeting}>
             <span>{typedGreeting}</span><span class="cursor" aria-hidden="true"></span>
           </h1>
-          <p class="hero-summary">{profile.heroSummary}</p>
+          <p class="hero-summary">{p.heroSummary}</p>
         </div>
       </div>
 
       <div class="cta-row">
-        <a href="#projects" class="btn btn-ghost">View Projects</a>
-        <a href="#experience" class="btn btn-ghost">Experience</a>
-        <a href={profile.githubUrl} target="_blank" rel="noreferrer" class="btn btn-ghost">
-          GitHub
+        <a href="#projects" class="btn btn-ghost">{p.ui.hero.viewProjects}</a>
+        <a href="#experience" class="btn btn-ghost">{p.ui.hero.experience}</a>
+        <a href={p.githubUrl} target="_blank" rel="noreferrer" class="btn btn-ghost">
+          {p.ui.hero.github}
         </a>
-        <a href="#contact" class="btn btn-ghost">Contact</a>
+        <a href="#contact" class="btn btn-ghost">{p.ui.hero.contact}</a>
+        <LanguageSwitcher />
       </div>
     </div>
 
@@ -57,7 +61,7 @@
           <span class="prompt">$</span> cat profile.json
         </div>
         <div class="facts">
-          {#each profile.quickFacts as fact}
+          {#each p.quickFacts as fact}
             <div class="fact-row">
               <span class="fact-key">{fact.key}</span>
               <span class="fact-sep">:</span>
@@ -145,6 +149,7 @@
   .cta-row {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     gap: 12px;
   }
 

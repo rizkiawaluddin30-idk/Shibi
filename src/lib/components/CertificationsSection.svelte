@@ -1,6 +1,8 @@
 <script lang="ts">
-  import { profile, type CertificationItem } from "$lib/data/profile";
+  import { lang } from "$lib/stores/lang.svelte";
+  import { getProfile, type CertificationItem } from "$lib/data/profile";
 
+  const p = $derived(getProfile(lang.current));
   let activeCert = $state<CertificationItem | null>(null);
 
   function handleKeydown(event: KeyboardEvent) {
@@ -12,13 +14,13 @@
 
 <svelte:window onkeydown={handleKeydown} />
 
-{#if profile.certifications.length > 0}
+{#if p.certifications.length > 0}
   <section id="certifications" class="section">
     <div class="container">
-      <h2 class="section-header"><span class="hex">0x03</span>- Certifications</h2>
+      <h2 class="section-header"><span class="hex">0x03</span>- {p.ui.sections.certifications}</h2>
 
       <div class="cert-grid">
-        {#each profile.certifications as cert}
+        {#each p.certifications as cert}
           <article class="cert-card">
             <button
               type="button"
@@ -38,7 +40,7 @@
                   class="cert-btn"
                   onclick={() => (activeCert = cert)}
                 >
-                  Preview
+                  {p.ui.certs.preview}
                 </button>
                 {#if cert.verifyUrl}
                   <a
@@ -47,7 +49,7 @@
                     rel="noreferrer"
                     class="cert-btn primary"
                   >
-                    Verify on Credly &nearr;
+                    {p.ui.certs.verifyCredly} &nearr;
                   </a>
                 {/if}
               </div>
@@ -84,7 +86,7 @@
           onclick={() => (activeCert = null)}
           aria-label="Close preview"
         >
-          Close [ESC]
+          {p.ui.certs.closeModal}
         </button>
       </div>
       <img src={activeCert.image} alt={activeCert.title} class="modal-img" />

@@ -1,15 +1,18 @@
 <script lang="ts">
-  import { profile } from "$lib/data/profile";
+  import { lang } from "$lib/stores/lang.svelte";
+  import { getProfile } from "$lib/data/profile";
   import TerminalWindow from "./TerminalWindow.svelte";
+
+  const p = $derived(getProfile(lang.current));
 </script>
 
 <section id="about" class="section">
   <div class="container">
-    <h2 class="section-header"><span class="hex">0x00</span>- About Me</h2>
+    <h2 class="section-header"><span class="hex">0x00</span>- {p.ui.sections.about}</h2>
 
     <div class="about-grid">
       <div class="about-story">
-        {#each profile.aboutParagraphs as paragraph}
+        {#each p.aboutParagraphs as paragraph}
           <p>{paragraph}</p>
         {/each}
       </div>
@@ -20,7 +23,7 @@
             <span class="prompt">$</span> ls --skills
           </div>
           <div class="skill-groups">
-            {#each profile.skills as group}
+            {#each p.skills as group}
               <div class="skill-group">
                 <div class="skill-cat">{group.category}:</div>
                 <div class="skill-items">
