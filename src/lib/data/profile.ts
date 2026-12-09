@@ -169,7 +169,7 @@ export const profile: ProfileData = {
   certifications: [
     {
       title: "MBKM Mandiri Internship Certificate",
-      issuer: "PT Kasoem · Kampus Merdeka",
+      issuer: "PT Kasoem Internship",
       issuedOn: "Dec 31, 2025",
       image: "/images/kasoem-mbkm-cert.jpg"
     },
