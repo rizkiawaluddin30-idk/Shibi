@@ -3,7 +3,8 @@
     { href: "#about", label: "0x00 About" },
     { href: "#experience", label: "0x01 Experience" },
     { href: "#projects", label: "0x02 Projects" },
-    { href: "#contact", label: "0x03 Contact" }
+    { href: "#certifications", label: "0x03 Certs" },
+    { href: "#contact", label: "0x04 Contact" }
   ];
 </script>
 

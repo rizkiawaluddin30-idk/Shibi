@@ -21,7 +21,7 @@
 
 <section id="contact" class="section">
   <div class="container">
-    <h2 class="section-header"><span class="hex">0x03</span>- Contact &amp; Socials</h2>
+    <h2 class="section-header"><span class="hex">0x04</span>- Contact &amp; Socials</h2>
 
     <div class="contact-wrap">
       <TerminalWindow title="contacts.sh">
