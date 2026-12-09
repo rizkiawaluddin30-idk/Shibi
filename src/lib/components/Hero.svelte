@@ -25,20 +25,21 @@
 <section id="top" class="hero">
   <div class="container hero-grid">
     <div class="hero-left">
-      <div class="greeting-row">
+      <div class="hero-intro">
         <img
           src={profile.avatar.src}
           alt={profile.avatar.alt}
           class="avatar-img"
-          width="76"
-          height="76"
+          width="124"
+          height="124"
         />
-        <h1 class="hero-title" aria-label={profile.greeting}>
-          <span>{typedGreeting}</span><span class="cursor" aria-hidden="true"></span>
-        </h1>
+        <div class="hero-copy">
+          <h1 class="hero-title" aria-label={profile.greeting}>
+            <span>{typedGreeting}</span><span class="cursor" aria-hidden="true"></span>
+          </h1>
+          <p class="hero-summary">{profile.heroSummary}</p>
+        </div>
       </div>
-
-      <p class="hero-summary">{profile.heroSummary}</p>
 
       <div class="cta-row">
         <a href="#projects" class="btn btn-ghost">View Projects</a>
@@ -81,16 +82,16 @@
     align-items: center;
   }
 
-  .greeting-row {
+  .hero-intro {
     display: flex;
     align-items: center;
-    gap: 18px;
-    margin-bottom: 18px;
+    gap: 22px;
+    margin-bottom: 28px;
   }
 
   .avatar-img {
-    width: 76px;
-    height: 76px;
+    width: 124px;
+    height: 124px;
     aspect-ratio: 1 / 1;
     border-radius: 50%;
     object-fit: cover;
@@ -98,6 +99,13 @@
     border: 2px solid var(--arctic-fg);
     box-shadow: 0 0 20px rgba(125, 211, 252, 0.14);
     flex-shrink: 0;
+  }
+
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
   }
 
   .hero-title {
@@ -128,7 +136,7 @@
   }
 
   .hero-summary {
-    margin: 0 0 28px;
+    margin: 0;
     color: rgba(241, 246, 249, 0.82);
     font-size: 1.02rem;
     max-width: 56ch;
@@ -209,6 +217,19 @@
     .hero-grid {
       grid-template-columns: 1fr;
       gap: 28px;
+    }
+  }
+
+  @media (max-width: 540px) {
+    .hero-intro {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .avatar-img {
+      width: 104px;
+      height: 104px;
     }
   }
 </style>

@@ -210,6 +210,16 @@ export const profile: ProfileData = {
       tags: ["SvelteKit", "Svelte 5", "TypeScript", "Vite", "Vercel"],
       repoUrl: "https://github.com/rizkiawaluddin30-idk/shibi",
       demoUrl: "https://amiki.my.id"
+    },
+    {
+      name: "Wildan Portfolio",
+      subtitle: "Editorial Assurance Dossier",
+      type: "Client Project · WebAssembly",
+      description:
+        "A custom personal portfolio and editorial assurance dossier built for Wildan Musyafa Hadzami, CTT, CPTT, powered by Rust, WebAssembly, and TypeScript.",
+      tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
+      demoUrl: "https://porto-wildan-dusky.vercel.app"
     }
   ],
   publications: [
