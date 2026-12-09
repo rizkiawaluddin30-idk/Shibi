@@ -156,8 +156,8 @@ const sharedContacts: SocialLink[] = [
   },
   {
     label: "YouTube",
-    handle: "@rzki9820",
-    url: "https://www.youtube.com/@rzki9820"
+    handle: "@laufey666",
+    url: "https://www.youtube.com/@laufey666"
   }
 ];
 
@@ -181,7 +181,8 @@ const enProfile: ProfileData = {
     { key: "name", value: "Ahmad Rizki Awaluddin" },
     { key: "alias", value: "Rizki / Miki" },
     { key: "status", value: "Final-Year Student" },
-    { key: "campus", value: "UPN Veteran Jakarta (Information Systems)" },
+    { key: "campus", value: "UPN Veteran Jakarta" },
+    { key: "major", value: "Information Systems (S1)" },
     { key: "focus", value: "Full-Stack Development" },
     { key: "location", value: "Bintaro, South Tangerang" }
   ],
@@ -388,7 +389,8 @@ const idProfile: ProfileData = {
     { key: "name", value: "Ahmad Rizki Awaluddin" },
     { key: "alias", value: "Rizki / Miki" },
     { key: "status", value: "Mahasiswa Semester Akhir" },
-    { key: "campus", value: "UPN Veteran Jakarta (S1 Sistem Informasi)" },
+    { key: "campus", value: "UPN Veteran Jakarta" },
+    { key: "major", value: "S1 Sistem Informasi" },
     { key: "focus", value: "Full-Stack Development" },
     { key: "location", value: "Bintaro, Tangerang Selatan" }
   ],
@@ -586,7 +588,8 @@ const jaProfile: ProfileData = {
     { key: "name", value: "Ahmad Rizki Awaluddin" },
     { key: "alias", value: "Rizki / Miki (ミキ)" },
     { key: "status", value: "大学最終学年" },
-    { key: "campus", value: "UPN Veteran Jakarta（情報システム学科）" },
+    { key: "campus", value: "UPN Veteran Jakarta" },
+    { key: "major", value: "情報システム学科 (S1)" },
     { key: "focus", value: "フルスタック開発" },
     { key: "location", value: "ビンタロ、南タンゲラン" }
   ],

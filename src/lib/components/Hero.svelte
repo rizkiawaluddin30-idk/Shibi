@@ -213,17 +213,20 @@
 
   .fact-row {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    align-items: baseline;
     gap: 6px;
     font-size: 0.83rem;
   }
 
   .fact-key {
     color: var(--accent);
+    flex-shrink: 0;
   }
 
   .fact-sep {
     color: var(--arctic-prim);
+    flex-shrink: 0;
   }
 
   .fact-val {
