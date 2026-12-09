@@ -243,7 +243,7 @@ const enProfile: ProfileData = {
       period: "Aug 2025 - Dec 2025",
       logo: "/images/logos/kasoem-group.jpg",
       summary:
-        "Interned in the Marketing division (CRM team) back when I was still figuring out my career path. Day-to-day work revolved around crunching hundreds of thousands of customer rows in Excel for marketing needs, definitely not your typical developer role.",
+        "Interned in the Marketing division (CRM team) of PT Kasoem back when I was still figuring out my career path. Day-to-day work revolved around crunching hundreds of thousands of customer rows in Excel for marketing needs, definitely not your typical developer role.",
       highlightLabel: "Late-Game Comeback",
       highlight:
         "As a parting gift at the end of my internship, I built a desktop data-processing app using Python, Pandas, and Tkinter to make handling Excel customer data much faster, easier, and more accurate, bringing my inner developer back in the late game.",
@@ -443,7 +443,7 @@ const idProfile: ProfileData = {
       period: "Agu 2025 - Des 2025",
       logo: "/images/logos/kasoem-group.jpg",
       summary:
-        "Magang di divisi Marketing bagian CRM waktu masih mencari arah karir. Kerjaan sehari-hari berkutat mengolah ratusan ribu baris data pelanggan di Excel untuk kebutuhan marketing, jauh dari kerjaan developer pada umumnya.",
+        "Magang di divisi Marketing bagian CRM di PT Kasoem waktu masih mencari arah karir. Kerjaan sehari-hari berkutat mengolah ratusan ribu baris data pelanggan di Excel untuk kebutuhan marketing, jauh dari kerjaan developer pada umumnya.",
       highlightLabel: "Comeback di Akhir Magang",
       highlight:
         "Sebagai hadiah perpisahan di akhir magang, saya bikin aplikasi desktop pengolahan data pakai Python, Pandas, dan Tkinter supaya olah data Excel jadi jauh lebih cepat, gampang, dan akurat.",
@@ -642,7 +642,7 @@ const jaProfile: ProfileData = {
       period: "2025年8月 - 2025年12月",
       logo: "/images/logos/kasoem-group.jpg",
       summary:
-        "まだキャリアの方向性を探っていた時期にCRMマーケティング部門でインターンをしました。日々の業務はExcelで数十万行の顧客データを処理することで、いわゆる開発者の仕事とは少し違う環境でした。",
+        "まだキャリアの方向性を探っていた時期に、PT KasoemのCRMマーケティング部門でインターンをしました。日々の業務はExcelで数十万行の顧客データを処理することで、いわゆる開発者の仕事とは少し違う環境でした。",
       highlightLabel: "終盤のカムバック",
       highlight:
         "インターン最終盤のお別れギフトとして、Python・Pandas・TkinterでExcelデータ処理用のデスクトップアプリを開発し、チーム作業をより速く正確にしました。",
