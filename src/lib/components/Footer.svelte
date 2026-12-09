@@ -11,7 +11,6 @@
 
 <style>
   .footer {
-    border-top: 1px solid var(--border);
     padding: 28px 0 36px;
     font-family: var(--font-mono);
     font-size: 0.8rem;
