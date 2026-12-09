@@ -298,6 +298,15 @@ const enProfile: ProfileData = {
       tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
       repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
       demoUrl: "https://porto-wildan-dusky.vercel.app"
+    },
+    {
+      name: "Studyplan App",
+      subtitle: "Native App Version of Studyplan",
+      type: "Personal Project · Tauri v2",
+      description:
+        "A lightweight native app evolution of Studyplan built with Tauri v2, React 19, Tailwind CSS v4, and Dexie (IndexedDB) for offline-first academic task tracking with native notifications.",
+      tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     }
   ],
   publications: [
@@ -480,6 +489,15 @@ const idProfile: ProfileData = {
       tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
       repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
       demoUrl: "https://porto-wildan-dusky.vercel.app"
+    },
+    {
+      name: "Studyplan App",
+      subtitle: "Versi Aplikasi Native dari Studyplan",
+      type: "Project Pribadi · Tauri v2",
+      description:
+        "Pengembangan Studyplan versi aplikasi native yang ringan menggunakan Tauri v2, React 19, Tailwind CSS v4, dan Dexie (IndexedDB) untuk manajemen tugas akademik offline-first lengkap dengan notifikasi native.",
+      tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     }
   ],
   publications: [
@@ -661,6 +679,15 @@ const jaProfile: ProfileData = {
       tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
       repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
       demoUrl: "https://porto-wildan-dusky.vercel.app"
+    },
+    {
+      name: "Studyplan App",
+      subtitle: "Studyplanのネイティブアプリ版",
+      type: "個人制作 · Tauri v2",
+      description:
+        "Tauri v2・React 19・Tailwind CSS v4・Dexie（IndexedDB）で開発したStudyplanの軽量ネイティブアプリ版。オフライン対応とネイティブ通知で学術タスクを管理できます。",
+      tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     }
   ],
   publications: [
