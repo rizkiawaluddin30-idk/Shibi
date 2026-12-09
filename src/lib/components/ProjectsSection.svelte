@@ -51,6 +51,37 @@
         </article>
       {/each}
     </div>
+
+    {#if profile.publications.length > 0}
+      <div class="pub-section">
+        <h3 class="sub-heading">// publications</h3>
+        <div class="pub-list">
+          {#each profile.publications as pub}
+            <article class="pub-card">
+              <div class="pub-meta">{pub.field} · {pub.publisher}</div>
+              <h4 class="pub-title">{pub.title}</h4>
+              <p class="pub-original">{pub.originalTitle}</p>
+              <p class="pub-desc">{pub.description}</p>
+              <div class="pub-footer">
+                <div class="pub-tags">
+                  {#each pub.tags as tag}
+                    <span class="tag">{tag}</span>
+                  {/each}
+                </div>
+                <a
+                  href={pub.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  class="proj-link primary"
+                >
+                  Read on ResearchGate &nearr;
+                </a>
+              </div>
+            </article>
+          {/each}
+        </div>
+      </div>
+    {/if}
   </div>
 </section>
 
@@ -153,5 +184,74 @@
     font-family: var(--font-mono);
     font-size: 0.78rem;
     color: var(--arctic-prim);
+  }
+
+  .pub-section {
+    margin-top: 36px;
+  }
+
+  .sub-heading {
+    font-family: var(--font-mono);
+    font-size: 0.92rem;
+    font-weight: 400;
+    color: var(--arctic-prim);
+    margin: 0 0 14px;
+  }
+
+  .pub-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .pub-card {
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 22px 24px;
+  }
+
+  .pub-meta {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+
+  .pub-title {
+    margin: 0 0 4px;
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--arctic-text);
+  }
+
+  .pub-original {
+    margin: 0 0 12px;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--arctic-prim);
+    font-style: italic;
+  }
+
+  .pub-desc {
+    margin: 0 0 16px;
+    font-size: 0.93rem;
+    color: rgba(241, 246, 249, 0.84);
+  }
+
+  .pub-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+
+  .pub-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
   }
 </style>

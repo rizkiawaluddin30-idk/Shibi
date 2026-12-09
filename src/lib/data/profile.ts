@@ -16,6 +16,7 @@ export interface ExperienceItem {
   role: string;
   company: string;
   period: string;
+  status?: string;
   location?: string;
   summary: string;
   highlightLabel?: string;
@@ -38,7 +39,17 @@ export interface CertificationItem {
   issuer: string;
   issuedOn: string;
   image: string;
-  verifyUrl: string;
+  verifyUrl?: string;
+}
+
+export interface PublicationItem {
+  title: string;
+  originalTitle: string;
+  field: string;
+  publisher: string;
+  description: string;
+  tags: string[];
+  url: string;
 }
 
 export interface SocialLink {
@@ -69,6 +80,7 @@ export interface ProfileData {
   experiences: ExperienceItem[];
   certifications: CertificationItem[];
   projects: ProjectItem[];
+  publications: PublicationItem[];
   contacts: SocialLink[];
 }
 
@@ -131,6 +143,18 @@ export const profile: ProfileData = {
   ],
   experiences: [
     {
+      role: "Finance Division Intern (R&D & Thesis)",
+      company: "PT Kasoem Vision Care",
+      period: "Dec 2026 - Unknown",
+      status: "Coming Soon",
+      summary:
+        "Returning to PT Kasoem, this time specifically at PT Kasoem Vision Care in the Finance division with a clear engineering mission for both R&D and my undergraduate thesis.",
+      highlightLabel: "Upcoming System",
+      highlight:
+        "Building a Web-Based Operational Expense Submission and Approval Monitoring Information System for PT Kasoem Vision Care (Sistem Informasi Pengajuan dan Monitoring Persetujuan Pengeluaran Operasional Berbasis Web).",
+      tags: ["Full-Stack Web", "R&D", "Undergraduate Thesis", "Finance Ops"]
+    },
+    {
       role: "CRM Marketing Intern",
       company: "PT Kasoem",
       period: "Aug 2025 - Dec 2025",
@@ -143,6 +167,12 @@ export const profile: ProfileData = {
     }
   ],
   certifications: [
+    {
+      title: "MBKM Mandiri Internship Certificate",
+      issuer: "PT Kasoem · Kampus Merdeka",
+      issuedOn: "Dec 31, 2025",
+      image: "/images/kasoem-mbkm-cert.jpg"
+    },
     {
       title: "Data Classification and Summarization Using IBM Granite",
       issuer: "IBM SkillsBuild",
@@ -180,6 +210,18 @@ export const profile: ProfileData = {
       tags: ["SvelteKit", "Svelte 5", "TypeScript", "Vite", "Vercel"],
       repoUrl: "https://github.com/rizkiawaluddin30-idk/shibi",
       demoUrl: "https://amiki.my.id"
+    }
+  ],
+  publications: [
+    {
+      title: "User Interface Design on Job Quest Application",
+      originalTitle: "Perancangan Desain Antarmuka Pada Aplikasi Job Quest",
+      field: "Human-Computer Interaction",
+      publisher: "ResearchGate",
+      description:
+        "A Human-Computer Interaction research publication focused on designing an intuitive, user-centered interface for the Job Quest application.",
+      tags: ["HCI", "UI/UX Design", "Research"],
+      url: "https://www.researchgate.net/publication/386853598_Perancangan_Desain_Antarmuka_Pada_Aplikasi_Job_Quest_User_Interface_Design_On_Job_Quest_Application"
     }
   ],
   contacts: [

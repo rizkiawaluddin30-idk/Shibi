@@ -22,6 +22,9 @@
           <div class="exp-meta">
             <span class="exp-period">{exp.period}</span>
             <span class="exp-company">{exp.company}</span>
+            {#if exp.status}
+              <span class="exp-status">{exp.status}</span>
+            {/if}
           </div>
 
           <h3 class="exp-role">{exp.role}</h3>
@@ -71,14 +74,16 @@
                   >
                     Preview
                   </button>
-                  <a
-                    href={cert.verifyUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    class="cert-btn primary"
-                  >
-                    Verify on Credly &nearr;
-                  </a>
+                  {#if cert.verifyUrl}
+                    <a
+                      href={cert.verifyUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      class="cert-btn primary"
+                    >
+                      Verify on Credly &nearr;
+                    </a>
+                  {/if}
                 </div>
               </div>
             </article>
@@ -167,6 +172,15 @@
 
   .exp-company {
     color: var(--arctic-prim);
+  }
+
+  .exp-status {
+    padding: 2px 8px;
+    font-size: 0.72rem;
+    color: var(--green);
+    background-color: rgba(74, 222, 128, 0.12);
+    border: 1px solid rgba(74, 222, 128, 0.35);
+    border-radius: 999px;
   }
 
   .exp-role {
