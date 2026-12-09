@@ -37,7 +37,7 @@
           height="124"
         />
         <div class="hero-copy">
-          <h1 class="hero-title" aria-label={p.greeting}>
+          <h1 class="hero-title" class:ja={lang.current === "ja"} aria-label={p.greeting}>
             <span>{typedGreeting}</span><span class="cursor" aria-hidden="true"></span>
           </h1>
           <p class="hero-summary">{p.heroSummary}</p>
@@ -124,6 +124,12 @@
     letter-spacing: -0.02em;
     min-height: 1.2em;
     color: var(--arctic-text);
+  }
+
+  .hero-title.ja {
+    font-size: clamp(1.55rem, 3.4vw, 2.45rem);
+    letter-spacing: -0.03em;
+    white-space: nowrap;
   }
 
   .cursor {
@@ -245,6 +251,12 @@
     .avatar-img {
       width: 104px;
       height: 104px;
+    }
+  }
+
+  @media (max-width: 400px) {
+    .hero-title.ja {
+      white-space: normal;
     }
   }
 </style>
