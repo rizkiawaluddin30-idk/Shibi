@@ -152,7 +152,7 @@ export const profile: ProfileData = {
       highlightLabel: "Upcoming System",
       highlight:
         "Building a Web-Based Operational Expense Submission and Approval Monitoring Information System for PT Kasoem Vision Care (Sistem Informasi Pengajuan dan Monitoring Persetujuan Pengeluaran Operasional Berbasis Web).",
-      tags: ["Full-Stack Web", "R&D", "Undergraduate Thesis", "Finance Ops"]
+      tags: ["Laravel", "Bootstrap 5", "Full-Stack Web", "R&D", "Undergraduate Thesis"]
     },
     {
       role: "CRM Marketing Intern",
