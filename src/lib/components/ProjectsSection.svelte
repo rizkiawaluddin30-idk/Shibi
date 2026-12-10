@@ -126,7 +126,7 @@
     aspect-ratio: 16 / 9;
     overflow: hidden;
     border-bottom: 1px solid var(--border);
-    background-color: #0c1313;
+    background-color: #ffffff;
   }
 
   .project-banner {
