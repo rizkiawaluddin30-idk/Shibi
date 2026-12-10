@@ -292,6 +292,12 @@ const enProfile: ProfileData = {
       image: "/images/certs/bisa-ai-laravel-cert.jpg"
     },
     {
+      title: "Getting Started with AWS for Games - Part I",
+      issuer: "AWS Training & Certification",
+      issuedOn: "Dec 09, 2026",
+      image: "/images/certs/aws-for-games-cert.jpg"
+    },
+    {
       title: "Data Classification and Summarization Using IBM Granite",
       issuer: "IBM SkillsBuild × Hacktiv8",
       issuedOn: "Oct 09, 2025",
@@ -550,6 +556,12 @@ const idProfile: ProfileData = {
       image: "/images/certs/bisa-ai-laravel-cert.jpg"
     },
     {
+      title: "Getting Started with AWS for Games - Part I",
+      issuer: "AWS Training & Certification",
+      issuedOn: "09 Des 2026",
+      image: "/images/certs/aws-for-games-cert.jpg"
+    },
+    {
       title: "Data Classification and Summarization Using IBM Granite",
       issuer: "IBM SkillsBuild × Hacktiv8",
       issuedOn: "09 Okt 2025",
@@ -805,6 +817,12 @@ const jaProfile: ProfileData = {
       issuer: "BISA AI Academy",
       issuedOn: "2026年12月11日",
       image: "/images/certs/bisa-ai-laravel-cert.jpg"
+    },
+    {
+      title: "Getting Started with AWS for Games - Part I",
+      issuer: "AWS Training & Certification",
+      issuedOn: "2026年12月9日",
+      image: "/images/certs/aws-for-games-cert.jpg"
     },
     {
       title: "Data Classification and Summarization Using IBM Granite",
