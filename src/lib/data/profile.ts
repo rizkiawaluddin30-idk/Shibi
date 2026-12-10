@@ -304,6 +304,18 @@ const enProfile: ProfileData = {
       image: "/images/ibm-granite-cert.jpg",
       extraImages: ["/images/certs/hacktiv8-ibm-cert.jpg"],
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
+    },
+    {
+      title: "Pitch Deck",
+      issuer: "BISA AI Academy",
+      issuedOn: "Nov 21, 2024",
+      image: "/images/certs/bisa-ai-pitch-deck-cert.jpg"
+    },
+    {
+      title: "SPSS for Data Analysis",
+      issuer: "BISA AI Academy",
+      issuedOn: "Nov 11, 2024",
+      image: "/images/certs/bisa-ai-spss-cert.jpg"
     }
   ],
   activityCertifications: [
@@ -568,6 +580,18 @@ const idProfile: ProfileData = {
       image: "/images/ibm-granite-cert.jpg",
       extraImages: ["/images/certs/hacktiv8-ibm-cert.jpg"],
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
+    },
+    {
+      title: "Pitch Deck",
+      issuer: "BISA AI Academy",
+      issuedOn: "21 Nov 2024",
+      image: "/images/certs/bisa-ai-pitch-deck-cert.jpg"
+    },
+    {
+      title: "SPSS untuk Analisa Data",
+      issuer: "BISA AI Academy",
+      issuedOn: "11 Nov 2024",
+      image: "/images/certs/bisa-ai-spss-cert.jpg"
     }
   ],
   activityCertifications: [
@@ -831,6 +855,18 @@ const jaProfile: ProfileData = {
       image: "/images/ibm-granite-cert.jpg",
       extraImages: ["/images/certs/hacktiv8-ibm-cert.jpg"],
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
+    },
+    {
+      title: "ピッチデック（プレゼン資料設計）",
+      issuer: "BISA AI Academy",
+      issuedOn: "2024年11月21日",
+      image: "/images/certs/bisa-ai-pitch-deck-cert.jpg"
+    },
+    {
+      title: "データ分析のためのSPSS",
+      issuer: "BISA AI Academy",
+      issuedOn: "2024年11月11日",
+      image: "/images/certs/bisa-ai-spss-cert.jpg"
     }
   ],
   activityCertifications: [
