@@ -273,7 +273,7 @@ const enProfile: ProfileData = {
       description:
         "A full-stack academic task management web app that automatically calculates priority scores (0-100) based on deadline urgency, workload, difficulty, and academic weight.",
       tags: ["React 19", "Vite", "Tailwind CSS v4", "Express.js", "MySQL"],
-      image: "/images/projects/studyplan-web.png",
+      image: "/images/projects/studyplan-web.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/studyplan",
       demoUrl: "https://studyplan.cloud"
     },
@@ -284,7 +284,7 @@ const enProfile: ProfileData = {
       description:
         "A desktop automation app built with Python, Pandas, and Tkinter as a farewell gift during my PT Kasoem internship. Splits customer Excel sheets by birth date (1-31), normalizes phone numbers, and exports Qiscus-ready CSVs across Hearing and Vision customer segments.",
       tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
-      image: "/images/projects/bdsorter.png",
+      image: "/images/projects/bdsorter.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
     },
     {
@@ -305,7 +305,7 @@ const enProfile: ProfileData = {
       description:
         "A custom personal portfolio and editorial assurance dossier built for Wildan Musyafa Hadzami, CTT, CPTT, powered by Rust, WebAssembly, and TypeScript.",
       tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
-      image: "/images/projects/wildan-portfolio.png",
+      image: "/images/projects/wildan-portfolio.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
       demoUrl: "https://porto-wildan-dusky.vercel.app"
     },
@@ -316,7 +316,7 @@ const enProfile: ProfileData = {
       description:
         "A lightweight native app evolution of Studyplan built with Tauri v2, React 19, Tailwind CSS v4, and Dexie (IndexedDB) for offline-first academic task tracking with native notifications.",
       tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
-      image: "/images/projects/studyplan-app.png",
+      image: "/images/projects/studyplan-app.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     }
   ],
@@ -473,7 +473,7 @@ const idProfile: ProfileData = {
       description:
         "Aplikasi web manajemen tugas akademik yang menghitung skor prioritas otomatis (0-100) berdasarkan urgensi deadline, beban kerja, tingkat kesulitan, dan bobot akademik.",
       tags: ["React 19", "Vite", "Tailwind CSS v4", "Express.js", "MySQL"],
-      image: "/images/projects/studyplan-web.png",
+      image: "/images/projects/studyplan-web.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/studyplan",
       demoUrl: "https://studyplan.cloud"
     },
@@ -484,7 +484,7 @@ const idProfile: ProfileData = {
       description:
         "Aplikasi desktop yang dibuat pakai Python, Pandas, dan Tkinter sebagai hadiah perpisahan magang di PT Kasoem. Memecah data Excel pelanggan per tanggal lahir (1-31), merapikan nomor HP, dan mengekspor CSV siap pakai untuk Qiscus di segmen Hearing dan Vision.",
       tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
-      image: "/images/projects/bdsorter.png",
+      image: "/images/projects/bdsorter.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
     },
     {
@@ -505,7 +505,7 @@ const idProfile: ProfileData = {
       description:
         "Website portofolio pribadi dan editorial assurance dossier untuk Wildan Musyafa Hadzami, CTT, CPTT, dibangun menggunakan Rust, WebAssembly, dan TypeScript.",
       tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
-      image: "/images/projects/wildan-portfolio.png",
+      image: "/images/projects/wildan-portfolio.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
       demoUrl: "https://porto-wildan-dusky.vercel.app"
     },
@@ -516,7 +516,7 @@ const idProfile: ProfileData = {
       description:
         "Pengembangan Studyplan versi aplikasi native yang ringan menggunakan Tauri v2, React 19, Tailwind CSS v4, dan Dexie (IndexedDB) untuk manajemen tugas akademik offline-first lengkap dengan notifikasi native.",
       tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
-      image: "/images/projects/studyplan-app.png",
+      image: "/images/projects/studyplan-app.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     }
   ],
@@ -672,7 +672,7 @@ const jaProfile: ProfileData = {
       description:
         "締切の緊急度、作業量、難易度、単位の重要度から優先度スコア（0〜100）を自動計算するフルスタックのタスク管理Webアプリです。",
       tags: ["React 19", "Vite", "Tailwind CSS v4", "Express.js", "MySQL"],
-      image: "/images/projects/studyplan-web.png",
+      image: "/images/projects/studyplan-web.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/studyplan",
       demoUrl: "https://studyplan.cloud"
     },
@@ -683,7 +683,7 @@ const jaProfile: ProfileData = {
       description:
         "PT Kasoemのインターンお別れギフトとしてPython・Pandas・Tkinterで開発したデスクトップアプリ。誕生日（1〜31日）ごとに顧客Excelを分割し、電話番号を正規化してQiscus用CSVを出力します。",
       tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
-      image: "/images/projects/bdsorter.png",
+      image: "/images/projects/bdsorter.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
     },
     {
@@ -704,7 +704,7 @@ const jaProfile: ProfileData = {
       description:
         "Wildan Musyafa Hadzami, CTT, CPTT向けに制作した個人ポートフォリオ＆エディトリアル・アシュアランス・ドシエ。Rust・WebAssembly・TypeScriptで構築しています。",
       tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
-      image: "/images/projects/wildan-portfolio.png",
+      image: "/images/projects/wildan-portfolio.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
       demoUrl: "https://porto-wildan-dusky.vercel.app"
     },
@@ -715,7 +715,7 @@ const jaProfile: ProfileData = {
       description:
         "Tauri v2・React 19・Tailwind CSS v4・Dexie（IndexedDB）で開発したStudyplanの軽量ネイティブアプリ版。オフライン対応とネイティブ通知で学術タスクを管理できます。",
       tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
-      image: "/images/projects/studyplan-app.png",
+      image: "/images/projects/studyplan-app.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     }
   ],
