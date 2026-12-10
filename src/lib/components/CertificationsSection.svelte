@@ -128,7 +128,12 @@
           {p.ui.certs.closeModal}
         </button>
       </div>
-      <img src={activeCert.image} alt={activeCert.title} class="modal-img" />
+      <div class="modal-body" class:multi={Boolean(activeCert.extraImages?.length)}>
+        <img src={activeCert.image} alt={activeCert.title} class="modal-img" />
+        {#each activeCert.extraImages ?? [] as extraImg, i}
+          <img src={extraImg} alt={`${activeCert.title} (${i + 2})`} class="modal-img" />
+        {/each}
+      </div>
     </div>
   </div>
 {/if}
@@ -305,13 +310,33 @@
     border-color: var(--arctic-prim);
   }
 
+  .modal-body {
+    max-height: 82vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background: #0c1313;
+  }
+
+  .modal-body.multi {
+    padding: 14px;
+  }
+
   .modal-img {
     display: block;
     width: 100%;
     height: auto;
+    background: #ffffff;
+  }
+
+  .modal-body:not(.multi) .modal-img {
     max-height: 80vh;
     object-fit: contain;
-    background: #ffffff;
+  }
+
+  .modal-body.multi .modal-img {
+    border-radius: 4px;
   }
 
   @media (max-width: 960px) {

@@ -38,6 +38,7 @@ export interface CertificationItem {
   issuer: string;
   issuedOn: string;
   image: string;
+  extraImages?: string[];
   verifyUrl?: string;
 }
 
@@ -292,9 +293,10 @@ const enProfile: ProfileData = {
     },
     {
       title: "Data Classification and Summarization Using IBM Granite",
-      issuer: "IBM SkillsBuild",
+      issuer: "IBM SkillsBuild × Hacktiv8",
       issuedOn: "Oct 09, 2025",
       image: "/images/ibm-granite-cert.jpg",
+      extraImages: ["/images/certs/hacktiv8-ibm-cert.jpg"],
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
     }
   ],
@@ -549,9 +551,10 @@ const idProfile: ProfileData = {
     },
     {
       title: "Data Classification and Summarization Using IBM Granite",
-      issuer: "IBM SkillsBuild",
+      issuer: "IBM SkillsBuild × Hacktiv8",
       issuedOn: "09 Okt 2025",
       image: "/images/ibm-granite-cert.jpg",
+      extraImages: ["/images/certs/hacktiv8-ibm-cert.jpg"],
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
     }
   ],
@@ -805,9 +808,10 @@ const jaProfile: ProfileData = {
     },
     {
       title: "Data Classification and Summarization Using IBM Granite",
-      issuer: "IBM SkillsBuild",
+      issuer: "IBM SkillsBuild × Hacktiv8",
       issuedOn: "2025年10月9日",
       image: "/images/ibm-granite-cert.jpg",
+      extraImages: ["/images/certs/hacktiv8-ibm-cert.jpg"],
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
     }
   ],
