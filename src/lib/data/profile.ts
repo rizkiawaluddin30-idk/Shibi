@@ -285,10 +285,10 @@ const enProfile: ProfileData = {
   ],
   certifications: [
     {
-      title: "MBKM Mandiri Internship Certificate",
-      issuer: "PT Kasoem Internship",
-      issuedOn: "Dec 31, 2025",
-      image: "/images/kasoem-mbkm-cert.jpg"
+      title: "Fundamentals of Laravel Framework",
+      issuer: "BISA AI Academy",
+      issuedOn: "Dec 11, 2026",
+      image: "/images/certs/bisa-ai-laravel-cert.jpg"
     },
     {
       title: "Data Classification and Summarization Using IBM Granite",
@@ -414,7 +414,7 @@ const enProfile: ProfileData = {
       projects: "Selected Projects",
       publications: "// publications",
       certifications: "Certifications",
-      professionalCerts: "// professional & technical",
+      professionalCerts: "// skills & technical",
       activityCerts: "// leadership & campus activities",
       contact: "Contact & Socials"
     },
@@ -542,10 +542,10 @@ const idProfile: ProfileData = {
   ],
   certifications: [
     {
-      title: "Sertifikat Magang MBKM Mandiri",
-      issuer: "PT Kasoem Internship",
-      issuedOn: "31 Des 2025",
-      image: "/images/kasoem-mbkm-cert.jpg"
+      title: "Dasar-Dasar Framework Laravel",
+      issuer: "BISA AI Academy",
+      issuedOn: "11 Des 2026",
+      image: "/images/certs/bisa-ai-laravel-cert.jpg"
     },
     {
       title: "Data Classification and Summarization Using IBM Granite",
@@ -670,7 +670,7 @@ const idProfile: ProfileData = {
       projects: "Proyek Pilihan",
       publications: "// publikasi",
       certifications: "Sertifikasi",
-      professionalCerts: "// profesional & teknis",
+      professionalCerts: "// skill & teknis",
       activityCerts: "// organisasi & kegiatan kampus",
       contact: "Kontak & Sosmed"
     },
@@ -798,10 +798,10 @@ const jaProfile: ProfileData = {
   ],
   certifications: [
     {
-      title: "MBKM Mandiri インターンシップ修了証",
-      issuer: "PT Kasoem Internship",
-      issuedOn: "2025年12月31日",
-      image: "/images/kasoem-mbkm-cert.jpg"
+      title: "Laravelフレームワークの基礎",
+      issuer: "BISA AI Academy",
+      issuedOn: "2026年12月11日",
+      image: "/images/certs/bisa-ai-laravel-cert.jpg"
     },
     {
       title: "Data Classification and Summarization Using IBM Granite",
@@ -926,7 +926,7 @@ const jaProfile: ProfileData = {
       projects: "主な制作物",
       publications: "// 研究論文",
       certifications: "資格・認定",
-      professionalCerts: "// 専門・技術資格",
+      professionalCerts: "// スキル・技術資格",
       activityCerts: "// リーダーシップ・学内活動",
       contact: "連絡先・SNS"
     },
