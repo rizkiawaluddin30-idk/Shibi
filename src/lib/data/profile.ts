@@ -75,9 +75,13 @@ export interface UiStrings {
   sections: {
     about: string;
     experience: string;
+    workExperience: string;
+    organizationalExperience: string;
     projects: string;
     publications: string;
     certifications: string;
+    professionalCerts: string;
+    activityCerts: string;
     contact: string;
   };
   projects: {
@@ -115,7 +119,9 @@ export interface ProfileData {
   aboutParagraphs: string[];
   skills: SkillGroup[];
   experiences: ExperienceItem[];
+  organizationalExperiences: ExperienceItem[];
   certifications: CertificationItem[];
+  activityCertifications: CertificationItem[];
   projects: ProjectItem[];
   publications: PublicationItem[];
   contacts: SocialLink[];
@@ -250,6 +256,33 @@ const enProfile: ProfileData = {
       tags: ["Python", "Pandas", "Tkinter", "Excel", "CRM Data"]
     }
   ],
+  organizationalExperiences: [
+    {
+      role: "Head of Education Department",
+      company: "BSO Ar-Risalah FIK UPN Veteran Jakarta",
+      period: "2026",
+      status: "Active",
+      logo: "/images/logos/ar-risalah.png",
+      summary:
+        "Invited back to lead the Education Department after completing my 2025 term. Leading department members alongside the Vice Head while staying hands-on in realizing departmental work programs.",
+      highlightLabel: "Flagship Program",
+      highlight:
+        "Serving as Vice Project Officer for Bekal Penuntut Ilmu, the largest work program under my responsibility in this term.",
+      tags: ["Leadership", "Department Management", "Vice Project Officer", "Team Coordination"]
+    },
+    {
+      role: "Education Department Staff",
+      company: "BSO Ar-Risalah FIK UPN Veteran Jakarta",
+      period: "2025",
+      logo: "/images/logos/ar-risalah.png",
+      summary:
+        "Actively contributed to planning and executing departmental work programs throughout the 2025 management term at the Faculty of Computer Science student organization.",
+      highlightLabel: "Program Led",
+      highlight:
+        "Appointed as Project Officer (Ketua Pelaksana) for Kelas Ilmy (Jul - Aug 2025), overseeing end-to-end execution and team coordination.",
+      tags: ["Project Officer", "Event Management", "Teamwork", "Student Organization"]
+    }
+  ],
   certifications: [
     {
       title: "MBKM Mandiri Internship Certificate",
@@ -263,6 +296,32 @@ const enProfile: ProfileData = {
       issuedOn: "Oct 09, 2025",
       image: "/images/ibm-granite-cert.jpg",
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
+    }
+  ],
+  activityCertifications: [
+    {
+      title: "Curated Documentary Video Team, Lentera Project MKWK 2026",
+      issuer: "UPN Veteran Jakarta",
+      issuedOn: "Jun 17-18, 2026",
+      image: "/images/certs/lentera-mkwk-cert.jpg"
+    },
+    {
+      title: "Education Department Staff (2025/2026 Term)",
+      issuer: "BSO Ar-Risalah FIK UPNVJ",
+      issuedOn: "2025/2026",
+      image: "/images/certs/ar-risalah-staff-cert.jpg"
+    },
+    {
+      title: "Essay Competition Committee Staff, VetraTech Competition 2025",
+      issuer: "BSO Ar-Risalah & Rohis FEB Al-Jihad",
+      issuedOn: "Nov 19-29, 2025",
+      image: "/images/certs/vetratech-2025-cert.jpg"
+    },
+    {
+      title: "Project Officer (Ketua Pelaksana), Kelas Ilmy",
+      issuer: "BSO Ar-Risalah FIK UPNVJ",
+      issuedOn: "Jul 12 - Aug 12, 2025",
+      image: "/images/certs/kelas-ilmy-cert.jpg"
     }
   ],
   projects: [
@@ -349,10 +408,14 @@ const enProfile: ProfileData = {
     },
     sections: {
       about: "About Me",
-      experience: "Work Experience",
+      experience: "Experience",
+      workExperience: "// work experience",
+      organizationalExperience: "// organizational experience",
       projects: "Selected Projects",
       publications: "// publications",
       certifications: "Certifications",
+      professionalCerts: "// professional & technical",
+      activityCerts: "// leadership & campus activities",
       contact: "Contact & Socials"
     },
     projects: {
@@ -450,6 +513,33 @@ const idProfile: ProfileData = {
       tags: ["Python", "Pandas", "Tkinter", "Excel", "CRM Data"]
     }
   ],
+  organizationalExperiences: [
+    {
+      role: "Kepala Departemen Edukasi",
+      company: "BSO Ar-Risalah FIK UPN Veteran Jakarta",
+      period: "2026",
+      status: "Aktif",
+      logo: "/images/logos/ar-risalah.png",
+      summary:
+        "Diundang kembali untuk memimpin Departemen Edukasi setelah menyelesaikan periode 2025. Memimpin anggota departemen bersama wakil ketua sekaligus tetap turun langsung membantu realisasi program kerja.",
+      highlightLabel: "Proker Utama",
+      highlight:
+        "Menjabat sebagai Wakil Ketua Pelaksana (Vice Project Officer) untuk Bekal Penuntut Ilmu, program kerja terbesar yang saya tanggung jawabi pada periode ini.",
+      tags: ["Leadership", "Manajemen Departemen", "Wakil Ketua Pelaksana", "Koordinasi Tim"]
+    },
+    {
+      role: "Staf Departemen Edukasi",
+      company: "BSO Ar-Risalah FIK UPN Veteran Jakarta",
+      period: "2025",
+      logo: "/images/logos/ar-risalah.png",
+      summary:
+        "Aktif berkontribusi merancang dan merealisasikan berbagai program kerja Departemen Edukasi selama satu periode kepengurusan 2025 di organisasi mahasiswa Fakultas Ilmu Komputer.",
+      highlightLabel: "Proker yang Dipimpin",
+      highlight:
+        "Dipercaya menjadi Ketua Pelaksana (Project Officer) untuk Kelas Ilmy (Jul - Agu 2025), mengoordinasikan tim dan jalannya acara dari awal hingga akhir.",
+      tags: ["Ketua Pelaksana", "Manajemen Acara", "Kerja Tim", "Organisasi Kampus"]
+    }
+  ],
   certifications: [
     {
       title: "Sertifikat Magang MBKM Mandiri",
@@ -463,6 +553,32 @@ const idProfile: ProfileData = {
       issuedOn: "09 Okt 2025",
       image: "/images/ibm-granite-cert.jpg",
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
+    }
+  ],
+  activityCertifications: [
+    {
+      title: "Tim Video Dokumenter Lolos Kurasi, Pameran Lentera Project MKWK 2026",
+      issuer: "UPN Veteran Jakarta",
+      issuedOn: "17-18 Jun 2026",
+      image: "/images/certs/lentera-mkwk-cert.jpg"
+    },
+    {
+      title: "Staf Departemen Edukasi (Periode 2025/2026)",
+      issuer: "BSO Ar-Risalah FIK UPNVJ",
+      issuedOn: "2025/2026",
+      image: "/images/certs/ar-risalah-staff-cert.jpg"
+    },
+    {
+      title: "Staff Lomba Esai, VetraTech Competition 2025",
+      issuer: "BSO Ar-Risalah & Rohis FEB Al-Jihad",
+      issuedOn: "19-29 Nov 2025",
+      image: "/images/certs/vetratech-2025-cert.jpg"
+    },
+    {
+      title: "Ketua Pelaksana, Kelas Ilmy",
+      issuer: "BSO Ar-Risalah FIK UPNVJ",
+      issuedOn: "12 Jul - 12 Agu 2025",
+      image: "/images/certs/kelas-ilmy-cert.jpg"
     }
   ],
   projects: [
@@ -548,10 +664,14 @@ const idProfile: ProfileData = {
     },
     sections: {
       about: "Tentang Saya",
-      experience: "Pengalaman Kerja",
+      experience: "Pengalaman",
+      workExperience: "// pengalaman kerja",
+      organizationalExperience: "// pengalaman organisasi",
       projects: "Proyek Pilihan",
       publications: "// publikasi",
       certifications: "Sertifikasi",
+      professionalCerts: "// profesional & teknis",
+      activityCerts: "// organisasi & kegiatan kampus",
       contact: "Kontak & Sosmed"
     },
     projects: {
@@ -649,6 +769,33 @@ const jaProfile: ProfileData = {
       tags: ["Python", "Pandas", "Tkinter", "Excel", "CRM Data"]
     }
   ],
+  organizationalExperiences: [
+    {
+      role: "教育部門 部門長",
+      company: "BSO Ar-Risalah FIK UPN Veteran Jakarta",
+      period: "2026",
+      status: "活動中",
+      logo: "/images/logos/ar-risalah.png",
+      summary:
+        "2025年度の活動を経て、次期教育部門の部門長として再び招かれました。副部門長とともにメンバーを率いながら、部門プログラムの実現にも現場で携わっています。",
+      highlightLabel: "主要プログラム",
+      highlight:
+        "今期最大のプログラムである「Bekal Penuntut Ilmu」にて、副実行委員長（Vice Project Officer）を担当しています。",
+      tags: ["リーダーシップ", "部門運営", "副実行委員長", "チーム統括"]
+    },
+    {
+      role: "教育部門 スタッフ",
+      company: "BSO Ar-Risalah FIK UPN Veteran Jakarta",
+      period: "2025",
+      logo: "/images/logos/ar-risalah.png",
+      summary:
+        "情報科学部の学生団体にて、2025年度の教育部門プログラムの企画・運営に積極的に携わりました。",
+      highlightLabel: "担当プログラム",
+      highlight:
+        "「Kelas Ilmy」（2025年7月〜8月）の実行委員長（Project Officer）を務め、企画から運営・チーム連携までを一貫して担当しました。",
+      tags: ["実行委員長", "イベント運営", "チームワーク", "学生団体"]
+    }
+  ],
   certifications: [
     {
       title: "MBKM Mandiri インターンシップ修了証",
@@ -662,6 +809,32 @@ const jaProfile: ProfileData = {
       issuedOn: "2025年10月9日",
       image: "/images/ibm-granite-cert.jpg",
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
+    }
+  ],
+  activityCertifications: [
+    {
+      title: "Lentera Project MKWK 2026 選抜ドキュメンタリー映像チーム",
+      issuer: "UPN Veteran Jakarta",
+      issuedOn: "2026年6月17日-18日",
+      image: "/images/certs/lentera-mkwk-cert.jpg"
+    },
+    {
+      title: "教育部門スタッフ（2025/2026年度）",
+      issuer: "BSO Ar-Risalah FIK UPNVJ",
+      issuedOn: "2025/2026",
+      image: "/images/certs/ar-risalah-staff-cert.jpg"
+    },
+    {
+      title: "VetraTech Competition 2025 エッセイ部門運営スタッフ",
+      issuer: "BSO Ar-Risalah & Rohis FEB Al-Jihad",
+      issuedOn: "2025年11月19日-29日",
+      image: "/images/certs/vetratech-2025-cert.jpg"
+    },
+    {
+      title: "Kelas Ilmy 実行委員長（Project Officer）",
+      issuer: "BSO Ar-Risalah FIK UPNVJ",
+      issuedOn: "2025年7月12日 - 8月12日",
+      image: "/images/certs/kelas-ilmy-cert.jpg"
     }
   ],
   projects: [
@@ -747,10 +920,14 @@ const jaProfile: ProfileData = {
     },
     sections: {
       about: "自己紹介",
-      experience: "職歴・インターン",
+      experience: "経歴",
+      workExperience: "// 職歴・インターン",
+      organizationalExperience: "// 課外活動・学生団体",
       projects: "主な制作物",
       publications: "// 研究論文",
       certifications: "資格・認定",
+      professionalCerts: "// 専門・技術資格",
+      activityCerts: "// リーダーシップ・学内活動",
       contact: "連絡先・SNS"
     },
     projects: {

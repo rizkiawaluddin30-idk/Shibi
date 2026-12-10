@@ -9,6 +9,7 @@
   <div class="container">
     <h2 class="section-header"><span class="hex">0x01</span>- {p.ui.sections.experience}</h2>
 
+    <h3 class="sub-heading">{p.ui.sections.workExperience}</h3>
     <div class="timeline">
       {#each p.experiences as exp}
         <article class="exp-card">
@@ -48,10 +49,67 @@
         </article>
       {/each}
     </div>
+
+    {#if p.organizationalExperiences.length > 0}
+      <div class="exp-subsection">
+        <h3 class="sub-heading">{p.ui.sections.organizationalExperience}</h3>
+        <div class="timeline">
+          {#each p.organizationalExperiences as exp}
+            <article class="exp-card">
+              <div class="exp-header">
+                {#if exp.logo}
+                  <div class="exp-logo">
+                    <img src={exp.logo} alt={exp.company} class="exp-logo-img" />
+                  </div>
+                {/if}
+                <div class="exp-title-group">
+                  <div class="exp-meta">
+                    <span class="exp-period">{exp.period}</span>
+                    <span class="exp-company">{exp.company}</span>
+                    {#if exp.status}
+                      <span class="exp-status">{exp.status}</span>
+                    {/if}
+                  </div>
+                  <h3 class="exp-role">{exp.role}</h3>
+                </div>
+              </div>
+              <p class="exp-summary">{exp.summary}</p>
+
+              {#if exp.highlight}
+                <div class="exp-highlight">
+                  <span class="highlight-label">
+                    {exp.highlightLabel ?? "Highlight"}:
+                  </span>
+                  <span>{exp.highlight}</span>
+                </div>
+              {/if}
+
+              <div class="exp-tags">
+                {#each exp.tags as tag}
+                  <span class="tag">{tag}</span>
+                {/each}
+              </div>
+            </article>
+          {/each}
+        </div>
+      </div>
+    {/if}
   </div>
 </section>
 
 <style>
+  .sub-heading {
+    font-family: var(--font-mono);
+    font-size: 0.92rem;
+    font-weight: 400;
+    color: var(--arctic-prim);
+    margin: 0 0 14px;
+  }
+
+  .exp-subsection {
+    margin-top: 36px;
+  }
+
   .timeline {
     display: flex;
     flex-direction: column;

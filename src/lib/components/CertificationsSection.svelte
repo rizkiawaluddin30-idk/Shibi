@@ -14,49 +14,88 @@
 
 <svelte:window onkeydown={handleKeydown} />
 
-{#if p.certifications.length > 0}
+{#if p.certifications.length > 0 || p.activityCertifications.length > 0}
   <section id="certifications" class="section">
     <div class="container">
       <h2 class="section-header"><span class="hex">0x03</span>- {p.ui.sections.certifications}</h2>
 
-      <div class="cert-grid">
-        {#each p.certifications as cert}
-          <article class="cert-card">
-            <button
-              type="button"
-              class="cert-thumb-btn"
-              onclick={() => (activeCert = cert)}
-              aria-label={`Preview ${cert.title}`}
-            >
-              <img src={cert.image} alt={cert.title} class="cert-thumb" />
-            </button>
-
-            <div class="cert-info">
-              <div class="cert-meta">{cert.issuer} · {cert.issuedOn}</div>
-              <h3 class="cert-title">{cert.title}</h3>
-              <div class="cert-actions">
+      {#if p.certifications.length > 0}
+        <div class="cert-group">
+          <h3 class="sub-heading">{p.ui.sections.professionalCerts}</h3>
+          <div class="cert-grid">
+            {#each p.certifications as cert}
+              <article class="cert-card">
                 <button
                   type="button"
-                  class="cert-btn"
+                  class="cert-thumb-btn"
                   onclick={() => (activeCert = cert)}
+                  aria-label={`Preview ${cert.title}`}
                 >
-                  {p.ui.certs.preview}
+                  <img src={cert.image} alt={cert.title} class="cert-thumb" loading="lazy" />
                 </button>
-                {#if cert.verifyUrl}
-                  <a
-                    href={cert.verifyUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    class="cert-btn primary"
-                  >
-                    {p.ui.certs.verifyCredly} &nearr;
-                  </a>
-                {/if}
-              </div>
-            </div>
-          </article>
-        {/each}
-      </div>
+
+                <div class="cert-info">
+                  <div class="cert-meta">{cert.issuer} · {cert.issuedOn}</div>
+                  <h4 class="cert-title">{cert.title}</h4>
+                  <div class="cert-actions">
+                    <button
+                      type="button"
+                      class="cert-btn"
+                      onclick={() => (activeCert = cert)}
+                    >
+                      {p.ui.certs.preview}
+                    </button>
+                    {#if cert.verifyUrl}
+                      <a
+                        href={cert.verifyUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        class="cert-btn primary"
+                      >
+                        {p.ui.certs.verifyCredly} &nearr;
+                      </a>
+                    {/if}
+                  </div>
+                </div>
+              </article>
+            {/each}
+          </div>
+        </div>
+      {/if}
+
+      {#if p.activityCertifications.length > 0}
+        <div class="cert-group spaced">
+          <h3 class="sub-heading">{p.ui.sections.activityCerts}</h3>
+          <div class="cert-grid">
+            {#each p.activityCertifications as cert}
+              <article class="cert-card">
+                <button
+                  type="button"
+                  class="cert-thumb-btn"
+                  onclick={() => (activeCert = cert)}
+                  aria-label={`Preview ${cert.title}`}
+                >
+                  <img src={cert.image} alt={cert.title} class="cert-thumb" loading="lazy" />
+                </button>
+
+                <div class="cert-info">
+                  <div class="cert-meta">{cert.issuer} · {cert.issuedOn}</div>
+                  <h4 class="cert-title">{cert.title}</h4>
+                  <div class="cert-actions">
+                    <button
+                      type="button"
+                      class="cert-btn"
+                      onclick={() => (activeCert = cert)}
+                    >
+                      {p.ui.certs.preview}
+                    </button>
+                  </div>
+                </div>
+              </article>
+            {/each}
+          </div>
+        </div>
+      {/if}
     </div>
   </section>
 {/if}
@@ -95,48 +134,70 @@
 {/if}
 
 <style>
+  .sub-heading {
+    font-family: var(--font-mono);
+    font-size: 0.92rem;
+    font-weight: 400;
+    color: var(--arctic-prim);
+    margin: 0 0 14px;
+  }
+
+  .cert-group.spaced {
+    margin-top: 36px;
+  }
+
   .cert-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 16px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
   }
 
   .cert-card {
     display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 14px;
+    flex-direction: column;
     background-color: var(--bg-elevated);
     border: 1px solid var(--border);
     border-radius: 6px;
+    overflow: hidden;
+    transition:
+      transform 0.2s ease,
+      border-color 0.2s ease;
+  }
+
+  .cert-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(125, 211, 252, 0.45);
   }
 
   .cert-thumb-btn {
     padding: 0;
-    border: 1px solid var(--border);
-    border-radius: 4px;
+    width: 100%;
+    border: 0;
+    border-bottom: 1px solid var(--border);
     overflow: hidden;
-    background: transparent;
+    background: #ffffff;
     cursor: pointer;
     flex-shrink: 0;
   }
 
   .cert-thumb {
     display: block;
-    width: 120px;
+    width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
-    transition: transform 0.2s ease;
+    transition: transform 0.25s ease;
   }
 
-  .cert-thumb-btn:hover .cert-thumb {
-    transform: scale(1.04);
+  .cert-card:hover .cert-thumb {
+    transform: scale(1.03);
   }
 
   .cert-info {
     display: flex;
     flex-direction: column;
     gap: 6px;
+    padding: 14px 16px 16px;
+    flex-grow: 1;
     min-width: 0;
   }
 
@@ -158,7 +219,8 @@
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-top: 4px;
+    margin-top: auto;
+    padding-top: 10px;
   }
 
   .cert-btn {
@@ -252,15 +314,15 @@
     background: #ffffff;
   }
 
-  @media (max-width: 540px) {
-    .cert-card {
-      flex-direction: column;
-      align-items: flex-start;
+  @media (max-width: 960px) {
+    .cert-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+  }
 
-    .cert-thumb {
-      width: 100%;
-      max-width: 220px;
+  @media (max-width: 600px) {
+    .cert-grid {
+      grid-template-columns: 1fr;
     }
   }
 </style>
