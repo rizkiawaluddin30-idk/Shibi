@@ -312,18 +312,6 @@ const enProfile: ProfileData = {
       image: "/images/ibm-granite-cert.jpg",
       extraImages: ["/images/certs/hacktiv8-ibm-cert.jpg"],
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
-    },
-    {
-      title: "Pitch Deck",
-      issuer: "BISA AI Academy",
-      issuedOn: "Nov 21, 2024",
-      image: "/images/certs/bisa-ai-pitch-deck-cert.jpg"
-    },
-    {
-      title: "SPSS for Data Analysis",
-      issuer: "BISA AI Academy",
-      issuedOn: "Nov 11, 2024",
-      image: "/images/certs/bisa-ai-spss-cert.jpg"
     }
   ],
   activityCertifications: [
@@ -350,6 +338,24 @@ const enProfile: ProfileData = {
       issuer: "BSO Ar-Risalah FIK UPNVJ",
       issuedOn: "Jul 12 - Aug 12, 2025",
       image: "/images/certs/kelas-ilmy-cert.jpg"
+    },
+    {
+      title: "Faculty Guidance & Orientation (MABIM FIK 2023)",
+      issuer: "BEM FIK UPN Veteran Jakarta",
+      issuedOn: "Sep 2 - 16, 2023",
+      image: "/images/certs/mabim-fik-2023-cert.jpg"
+    },
+    {
+      title: "Participant, Workshop Skill Quality Lessons (SQL)",
+      issuer: "BEM FIK UPN Veteran Jakarta",
+      issuedOn: "Sep 03, 2023",
+      image: "/images/certs/workshop-sql-2023-cert.jpg"
+    },
+    {
+      title: "New Student Campus Life Orientation (PKKMB 2023/2024)",
+      issuer: "UPN Veteran Jakarta",
+      issuedOn: "Aug 12, 2023",
+      image: "/images/certs/pkkmb-2023-cert.jpg"
     }
   ],
   projects: [
@@ -606,18 +612,6 @@ const idProfile: ProfileData = {
       image: "/images/ibm-granite-cert.jpg",
       extraImages: ["/images/certs/hacktiv8-ibm-cert.jpg"],
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
-    },
-    {
-      title: "Pitch Deck",
-      issuer: "BISA AI Academy",
-      issuedOn: "21 Nov 2024",
-      image: "/images/certs/bisa-ai-pitch-deck-cert.jpg"
-    },
-    {
-      title: "SPSS untuk Analisa Data",
-      issuer: "BISA AI Academy",
-      issuedOn: "11 Nov 2024",
-      image: "/images/certs/bisa-ai-spss-cert.jpg"
     }
   ],
   activityCertifications: [
@@ -644,6 +638,24 @@ const idProfile: ProfileData = {
       issuer: "BSO Ar-Risalah FIK UPNVJ",
       issuedOn: "12 Jul - 12 Agu 2025",
       image: "/images/certs/kelas-ilmy-cert.jpg"
+    },
+    {
+      title: "Masa Bimbingan (MABIM) Fakultas Ilmu Komputer 2023",
+      issuer: "BEM FIK UPN Veteran Jakarta",
+      issuedOn: "2 - 16 Sep 2023",
+      image: "/images/certs/mabim-fik-2023-cert.jpg"
+    },
+    {
+      title: "Peserta, Workshop Skill Quality Lessons (SQL)",
+      issuer: "BEM FIK UPN Veteran Jakarta",
+      issuedOn: "03 Sep 2023",
+      image: "/images/certs/workshop-sql-2023-cert.jpg"
+    },
+    {
+      title: "Peserta PKKMB TA 2023/2024",
+      issuer: "UPN Veteran Jakarta",
+      issuedOn: "12 Agu 2023",
+      image: "/images/certs/pkkmb-2023-cert.jpg"
     }
   ],
   projects: [
@@ -899,18 +911,6 @@ const jaProfile: ProfileData = {
       image: "/images/ibm-granite-cert.jpg",
       extraImages: ["/images/certs/hacktiv8-ibm-cert.jpg"],
       verifyUrl: "https://www.credly.com/badges/9e62003e-0d3a-4cc9-a928-b8df32936592"
-    },
-    {
-      title: "ピッチデック（プレゼン資料設計）",
-      issuer: "BISA AI Academy",
-      issuedOn: "2024年11月21日",
-      image: "/images/certs/bisa-ai-pitch-deck-cert.jpg"
-    },
-    {
-      title: "データ分析のためのSPSS",
-      issuer: "BISA AI Academy",
-      issuedOn: "2024年11月11日",
-      image: "/images/certs/bisa-ai-spss-cert.jpg"
     }
   ],
   activityCertifications: [
@@ -937,6 +937,24 @@ const jaProfile: ProfileData = {
       issuer: "BSO Ar-Risalah FIK UPNVJ",
       issuedOn: "2025年7月12日 - 8月12日",
       image: "/images/certs/kelas-ilmy-cert.jpg"
+    },
+    {
+      title: "情報科学部 新入生指導プログラム（MABIM FIK 2023）",
+      issuer: "BEM FIK UPN Veteran Jakarta",
+      issuedOn: "2023年9月2日 - 16日",
+      image: "/images/certs/mabim-fik-2023-cert.jpg"
+    },
+    {
+      title: "Workshop Skill Quality Lessons (SQL) 参加者",
+      issuer: "BEM FIK UPN Veteran Jakarta",
+      issuedOn: "2023年9月3日",
+      image: "/images/certs/workshop-sql-2023-cert.jpg"
+    },
+    {
+      title: "新入生大学生活オリエンテーション（PKKMB 2023/2024）",
+      issuer: "UPN Veteran Jakarta",
+      issuedOn: "2023年8月12日",
+      image: "/images/certs/pkkmb-2023-cert.jpg"
     }
   ],
   projects: [
