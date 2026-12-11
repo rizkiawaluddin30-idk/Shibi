@@ -287,6 +287,12 @@ const enProfile: ProfileData = {
   ],
   certifications: [
     {
+      title: "Fundamentals of Node.js",
+      issuer: "BISA AI Academy",
+      issuedOn: "Dec 12, 2026",
+      image: "/images/certs/bisa-ai-nodejs-cert.jpg"
+    },
+    {
       title: "Web Development Fundamentals",
       issuer: "IBM SkillsBuild",
       issuedOn: "Dec 11, 2026",
@@ -594,6 +600,12 @@ const idProfile: ProfileData = {
   ],
   certifications: [
     {
+      title: "Dasar-Dasar Node.js",
+      issuer: "BISA AI Academy",
+      issuedOn: "12 Des 2026",
+      image: "/images/certs/bisa-ai-nodejs-cert.jpg"
+    },
+    {
       title: "Web Development Fundamentals",
       issuer: "IBM SkillsBuild",
       issuedOn: "11 Des 2026",
@@ -899,6 +911,12 @@ const jaProfile: ProfileData = {
     }
   ],
   certifications: [
+    {
+      title: "Node.jsの基礎",
+      issuer: "BISA AI Academy",
+      issuedOn: "2026年12月12日",
+      image: "/images/certs/bisa-ai-nodejs-cert.jpg"
+    },
     {
       title: "Web Development Fundamentals",
       issuer: "IBM SkillsBuild",
