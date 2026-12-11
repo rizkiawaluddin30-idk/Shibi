@@ -287,6 +287,13 @@ const enProfile: ProfileData = {
   ],
   certifications: [
     {
+      title: "Web Development Fundamentals",
+      issuer: "IBM SkillsBuild",
+      issuedOn: "Dec 11, 2026",
+      image: "/images/certs/ibm-web-dev-cert.jpg",
+      verifyUrl: "https://www.credly.com/badges/62a58a38-9934-4281-b79d-51ee14a140fc"
+    },
+    {
       title: "Fundamentals of Laravel Framework",
       issuer: "BISA AI Academy",
       issuedOn: "Dec 11, 2026",
@@ -574,6 +581,13 @@ const idProfile: ProfileData = {
   ],
   certifications: [
     {
+      title: "Web Development Fundamentals",
+      issuer: "IBM SkillsBuild",
+      issuedOn: "11 Des 2026",
+      image: "/images/certs/ibm-web-dev-cert.jpg",
+      verifyUrl: "https://www.credly.com/badges/62a58a38-9934-4281-b79d-51ee14a140fc"
+    },
+    {
       title: "Dasar-Dasar Framework Laravel",
       issuer: "BISA AI Academy",
       issuedOn: "11 Des 2026",
@@ -859,6 +873,13 @@ const jaProfile: ProfileData = {
     }
   ],
   certifications: [
+    {
+      title: "Web Development Fundamentals",
+      issuer: "IBM SkillsBuild",
+      issuedOn: "2026年12月11日",
+      image: "/images/certs/ibm-web-dev-cert.jpg",
+      verifyUrl: "https://www.credly.com/badges/62a58a38-9934-4281-b79d-51ee14a140fc"
+    },
     {
       title: "Laravelフレームワークの基礎",
       issuer: "BISA AI Academy",
