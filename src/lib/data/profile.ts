@@ -95,6 +95,8 @@ export interface UiStrings {
     preview: string;
     verifyCredly: string;
     closeModal: string;
+    showMore: string;
+    showLess: string;
   };
   contact: {
     copy: string;
@@ -484,7 +486,9 @@ const enProfile: ProfileData = {
     certs: {
       preview: "Preview",
       verifyCredly: "Verify on Credly",
-      closeModal: "Close [ESC]"
+      closeModal: "Close [ESC]",
+      showMore: "Show more",
+      showLess: "Show less"
     },
     contact: {
       copy: "Copy",
@@ -796,7 +800,9 @@ const idProfile: ProfileData = {
     certs: {
       preview: "Pratinjau",
       verifyCredly: "Verifikasi di Credly",
-      closeModal: "Tutup [ESC]"
+      closeModal: "Tutup [ESC]",
+      showMore: "Lihat lainnya",
+      showLess: "Tutup"
     },
     contact: {
       copy: "Salin",
@@ -1108,7 +1114,9 @@ const jaProfile: ProfileData = {
     certs: {
       preview: "プレビュー",
       verifyCredly: "Credlyで確認",
-      closeModal: "閉じる [ESC]"
+      closeModal: "閉じる [ESC]",
+      showMore: "もっと見る",
+      showLess: "閉じる"
     },
     contact: {
       copy: "コピー",

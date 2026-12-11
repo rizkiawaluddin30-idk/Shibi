@@ -2,8 +2,18 @@
   import { lang } from "$lib/stores/lang.svelte";
   import { getProfile, type CertificationItem } from "$lib/data/profile";
 
+  const MAX_VISIBLE = 6;
   const p = $derived(getProfile(lang.current));
   let activeCert = $state<CertificationItem | null>(null);
+  let showAllPro = $state(false);
+  let showAllActivity = $state(false);
+
+  const visiblePro = $derived(
+    showAllPro ? p.certifications : p.certifications.slice(0, MAX_VISIBLE)
+  );
+  const visibleActivity = $derived(
+    showAllActivity ? p.activityCertifications : p.activityCertifications.slice(0, MAX_VISIBLE)
+  );
 
   function handleKeydown(event: KeyboardEvent) {
     if (event.key === "Escape" && activeCert) {
@@ -23,7 +33,7 @@
         <div class="cert-group">
           <h3 class="sub-heading">{p.ui.sections.professionalCerts}</h3>
           <div class="cert-grid">
-            {#each p.certifications as cert}
+            {#each visiblePro as cert}
               <article class="cert-card">
                 <button
                   type="button"
@@ -60,6 +70,21 @@
               </article>
             {/each}
           </div>
+          {#if p.certifications.length > MAX_VISIBLE}
+            <div class="cert-toggle-wrap">
+              <button
+                type="button"
+                class="cert-toggle-btn"
+                onclick={() => (showAllPro = !showAllPro)}
+              >
+                {#if showAllPro}
+                  {p.ui.certs.showLess} &uarr;
+                {:else}
+                  {p.ui.certs.showMore} (+{p.certifications.length - MAX_VISIBLE}) &darr;
+                {/if}
+              </button>
+            </div>
+          {/if}
         </div>
       {/if}
 
@@ -67,7 +92,7 @@
         <div class="cert-group spaced">
           <h3 class="sub-heading">{p.ui.sections.activityCerts}</h3>
           <div class="cert-grid">
-            {#each p.activityCertifications as cert}
+            {#each visibleActivity as cert}
               <article class="cert-card">
                 <button
                   type="button"
@@ -94,6 +119,21 @@
               </article>
             {/each}
           </div>
+          {#if p.activityCertifications.length > MAX_VISIBLE}
+            <div class="cert-toggle-wrap">
+              <button
+                type="button"
+                class="cert-toggle-btn"
+                onclick={() => (showAllActivity = !showAllActivity)}
+              >
+                {#if showAllActivity}
+                  {p.ui.certs.showLess} &uarr;
+                {:else}
+                  {p.ui.certs.showMore} (+{p.activityCertifications.length - MAX_VISIBLE}) &darr;
+                {/if}
+              </button>
+            </div>
+          {/if}
         </div>
       {/if}
     </div>
@@ -255,6 +295,33 @@
   .cert-btn.primary:hover {
     background-color: var(--accent);
     color: #0c1313;
+  }
+
+  .cert-toggle-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 18px;
+  }
+
+  .cert-toggle-btn {
+    padding: 7px 16px;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--arctic-text);
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    cursor: pointer;
+    transition:
+      background-color 0.18s ease,
+      color 0.18s ease,
+      border-color 0.18s ease;
+  }
+
+  .cert-toggle-btn:hover {
+    background-color: var(--arctic-text);
+    color: #0c1313;
+    border-color: var(--arctic-text);
   }
 
   .modal-backdrop {
