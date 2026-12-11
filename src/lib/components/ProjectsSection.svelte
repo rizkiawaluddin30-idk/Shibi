@@ -90,7 +90,7 @@
                   rel="noreferrer"
                   class="proj-link primary"
                 >
-                  {p.ui.projects.readPaper} &nearr;
+                  {pub.ctaLabel ?? p.ui.projects.readPaper} &nearr;
                 </a>
               </div>
             </article>

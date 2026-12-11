@@ -50,6 +50,7 @@ export interface PublicationItem {
   description: string;
   tags: string[];
   url: string;
+  ctaLabel?: string;
 }
 
 export interface SocialLink {
@@ -401,6 +402,17 @@ const enProfile: ProfileData = {
   ],
   publications: [
     {
+      title: "Decision Support System for Software Engineer Recruitment Using the Profile Matching Method at PT. XYZ",
+      originalTitle: "Sistem Pendukung Keputusan Penerimaan Karyawan Baru Software Engineer Menggunakan Metode Profile Matching Pada PT. XYZ",
+      field: "Decision Support Systems",
+      publisher: "JUSTIKPEN Vol. 6 No. 1 (2026) · Garuda",
+      description:
+        "A Decision Support System research publication applying the Profile Matching method to evaluate and rank Software Engineer candidates objectively based on competency gaps.",
+      tags: ["Decision Support System", "Profile Matching", "Research"],
+      url: "https://garuda.kemdiktisaintek.go.id/documents/detail/6381657",
+      ctaLabel: "Read on Garuda"
+    },
+    {
       title: "User Interface Design on Job Quest Application",
       originalTitle: "Perancangan Desain Antarmuka Pada Aplikasi Job Quest",
       field: "Human-Computer Interaction",
@@ -677,6 +689,17 @@ const idProfile: ProfileData = {
   ],
   publications: [
     {
+      title: "Sistem Pendukung Keputusan Penerimaan Karyawan Baru Software Engineer Menggunakan Metode Profile Matching Pada PT. XYZ",
+      originalTitle: "Decision Support System for Software Engineer Recruitment Using the Profile Matching Method at PT. XYZ",
+      field: "Sistem Pendukung Keputusan",
+      publisher: "JUSTIKPEN Vol. 6 No. 1 (2026) · Garuda",
+      description:
+        "Publikasi penelitian Sistem Pendukung Keputusan yang menerapkan metode Profile Matching untuk menilai dan memeringkat kandidat Software Engineer secara objektif berdasarkan gap kompetensi.",
+      tags: ["Sistem Pendukung Keputusan", "Profile Matching", "Riset"],
+      url: "https://garuda.kemdiktisaintek.go.id/documents/detail/6381657",
+      ctaLabel: "Baca di Garuda"
+    },
+    {
       title: "Perancangan Desain Antarmuka Pada Aplikasi Job Quest",
       originalTitle: "User Interface Design on Job Quest Application",
       field: "Human-Computer Interaction",
@@ -951,6 +974,17 @@ const jaProfile: ProfileData = {
     }
   ],
   publications: [
+    {
+      title: "Profile Matching手法を用いたソフトウェアエンジニア採用のための意思決定支援システム",
+      originalTitle: "Sistem Pendukung Keputusan Penerimaan Karyawan Baru Software Engineer Menggunakan Metode Profile Matching Pada PT. XYZ",
+      field: "意思決定支援システム (DSS)",
+      publisher: "JUSTIKPEN Vol. 6 No. 1 (2026) · Garuda",
+      description:
+        "Profile Matching手法を活用し、コンピテンシーギャップに基づいてソフトウェアエンジニア候補者を客観的に評価・順位付けする意思決定支援システムの研究論文です。",
+      tags: ["意思決定支援システム", "Profile Matching", "研究"],
+      url: "https://garuda.kemdiktisaintek.go.id/documents/detail/6381657",
+      ctaLabel: "Garudaで読む"
+    },
     {
       title: "Job QuestアプリのUIデザイン設計",
       originalTitle: "Perancangan Desain Antarmuka Pada Aplikasi Job Quest",
