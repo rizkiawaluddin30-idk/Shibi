@@ -300,10 +300,17 @@ const enProfile: ProfileData = {
       image: "/images/certs/bisa-ai-laravel-cert.jpg"
     },
     {
-      title: "Getting Started with AWS for Games - Part I",
+      title: "AWS for Games Learning Plan: Game Servers",
       issuer: "AWS Training & Certification",
-      issuedOn: "Dec 09, 2026",
-      image: "/images/certs/aws-for-games-cert.jpg"
+      issuedOn: "Dec 11, 2026",
+      image: "/images/certs/aws-game-servers-plan-cert.jpg",
+      extraImages: [
+        "/images/certs/aws-for-games-cert.jpg",
+        "/images/certs/aws-games-part2-cert.jpg",
+        "/images/certs/aws-game-server-hosting-cert.jpg",
+        "/images/certs/aws-gamelift-fleetiq-cert.jpg",
+        "/images/certs/aws-games-containers-cert.jpg"
+      ]
     },
     {
       title: "Data Classification and Summarization Using IBM Granite",
@@ -600,10 +607,17 @@ const idProfile: ProfileData = {
       image: "/images/certs/bisa-ai-laravel-cert.jpg"
     },
     {
-      title: "Getting Started with AWS for Games - Part I",
+      title: "AWS for Games Learning Plan: Game Servers",
       issuer: "AWS Training & Certification",
-      issuedOn: "09 Des 2026",
-      image: "/images/certs/aws-for-games-cert.jpg"
+      issuedOn: "11 Des 2026",
+      image: "/images/certs/aws-game-servers-plan-cert.jpg",
+      extraImages: [
+        "/images/certs/aws-for-games-cert.jpg",
+        "/images/certs/aws-games-part2-cert.jpg",
+        "/images/certs/aws-game-server-hosting-cert.jpg",
+        "/images/certs/aws-gamelift-fleetiq-cert.jpg",
+        "/images/certs/aws-games-containers-cert.jpg"
+      ]
     },
     {
       title: "Data Classification and Summarization Using IBM Granite",
@@ -899,10 +913,17 @@ const jaProfile: ProfileData = {
       image: "/images/certs/bisa-ai-laravel-cert.jpg"
     },
     {
-      title: "Getting Started with AWS for Games - Part I",
+      title: "AWS for Games Learning Plan: Game Servers",
       issuer: "AWS Training & Certification",
-      issuedOn: "2026年12月9日",
-      image: "/images/certs/aws-for-games-cert.jpg"
+      issuedOn: "2026年12月11日",
+      image: "/images/certs/aws-game-servers-plan-cert.jpg",
+      extraImages: [
+        "/images/certs/aws-for-games-cert.jpg",
+        "/images/certs/aws-games-part2-cert.jpg",
+        "/images/certs/aws-game-server-hosting-cert.jpg",
+        "/images/certs/aws-gamelift-fleetiq-cert.jpg",
+        "/images/certs/aws-games-containers-cert.jpg"
+      ]
     },
     {
       title: "Data Classification and Summarization Using IBM Granite",
