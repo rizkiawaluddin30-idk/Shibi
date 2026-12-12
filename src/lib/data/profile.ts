@@ -426,6 +426,16 @@ const enProfile: ProfileData = {
       tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
       image: "/images/projects/studyplan-app.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
+    },
+    {
+      name: "Mikify",
+      subtitle: "Local-First Music Player & YouTube Music Streamer",
+      type: "Personal Project · Tauri v2",
+      description:
+        "A cross-platform (Windows & Android) local-first music player that also supports streaming from your YouTube Music library, built with Rust and Tauri v2.",
+      tags: ["Tauri v2", "Rust", "TypeScript", "YouTube Music", "Local-First"],
+      image: "/images/projects/mikify.jpg",
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikify"
     }
   ],
   publications: [
@@ -741,6 +751,16 @@ const idProfile: ProfileData = {
       tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
       image: "/images/projects/studyplan-app.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
+    },
+    {
+      name: "Mikify",
+      subtitle: "Pemutar Musik Local-First & Streaming YouTube Music",
+      type: "Proyek Pribadi · Tauri v2",
+      description:
+        "Aplikasi pemutar musik lintas platform (Windows & Android) berbasis local-first yang juga mendukung streaming langsung dari library YouTube Music, dibangun dengan Rust dan Tauri v2.",
+      tags: ["Tauri v2", "Rust", "TypeScript", "YouTube Music", "Local-First"],
+      image: "/images/projects/mikify.jpg",
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikify"
     }
   ],
   publications: [
@@ -1055,6 +1075,16 @@ const jaProfile: ProfileData = {
       tags: ["Tauri v2", "Rust", "React 19", "Tailwind CSS v4", "Dexie"],
       image: "/images/projects/studyplan-app.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
+    },
+    {
+      name: "Mikify",
+      subtitle: "ローカルファースト音楽プレイヤー & YouTube Music連携",
+      type: "個人制作 · Tauri v2",
+      description:
+        "Windows・Android対応のローカルファースト音楽プレイヤー。YouTube Musicライブラリのストリーミング再生にも対応しており、RustとTauri v2で構築しています。",
+      tags: ["Tauri v2", "Rust", "TypeScript", "YouTube Music", "Local-First"],
+      image: "/images/projects/mikify.jpg",
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikify"
     }
   ],
   publications: [
