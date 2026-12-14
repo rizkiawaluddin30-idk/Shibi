@@ -386,16 +386,6 @@ const enProfile: ProfileData = {
       demoUrl: "https://studyplan.cloud"
     },
     {
-      name: "BDSorter",
-      subtitle: "CRM Birthday Excel-to-Qiscus CSV Sorter",
-      type: "Internship Project · PT Kasoem",
-      description:
-        "A desktop automation app built with Python, Pandas, and Tkinter as a farewell gift during my PT Kasoem internship. Splits customer Excel sheets by birth date (1-31), normalizes phone numbers, and exports Qiscus-ready CSVs across Hearing and Vision customer segments.",
-      tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
-      image: "/images/projects/bdsorter.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
-    },
-    {
       name: "mikinoshibi",
       subtitle: "Personal About Me & CV Website",
       type: "Personal Project · Static Site",
@@ -405,17 +395,6 @@ const enProfile: ProfileData = {
       image: "/images/projects/mikinoshibi.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/shibi",
       demoUrl: "https://amiki.my.id"
-    },
-    {
-      name: "Wildan Portfolio",
-      subtitle: "Editorial Assurance Dossier",
-      type: "Client Project · WebAssembly",
-      description:
-        "A custom personal portfolio and editorial assurance dossier built for Wildan Musyafa Hadzami, CTT, CPTT, powered by Rust, WebAssembly, and TypeScript.",
-      tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
-      image: "/images/projects/wildan-portfolio.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
-      demoUrl: "https://porto-wildan-dusky.vercel.app"
     },
     {
       name: "Studyplan App",
@@ -711,16 +690,6 @@ const idProfile: ProfileData = {
       demoUrl: "https://studyplan.cloud"
     },
     {
-      name: "BDSorter",
-      subtitle: "Aplikasi Pemilah Excel Ulang Tahun CRM ke CSV Qiscus",
-      type: "Proyek Magang · PT Kasoem",
-      description:
-        "Aplikasi desktop yang dibuat pakai Python, Pandas, dan Tkinter sebagai hadiah perpisahan magang di PT Kasoem. Memecah data Excel pelanggan per tanggal lahir (1-31), merapikan nomor HP, dan mengekspor CSV siap pakai untuk Qiscus di segmen Hearing dan Vision.",
-      tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
-      image: "/images/projects/bdsorter.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
-    },
-    {
       name: "mikinoshibi",
       subtitle: "Website Pribadi About Me & CV",
       type: "Proyek Pribadi · Static Site",
@@ -730,17 +699,6 @@ const idProfile: ProfileData = {
       image: "/images/projects/mikinoshibi.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/shibi",
       demoUrl: "https://amiki.my.id"
-    },
-    {
-      name: "Wildan Portfolio",
-      subtitle: "Editorial Assurance Dossier",
-      type: "Proyek Klien · WebAssembly",
-      description:
-        "Website portofolio pribadi dan editorial assurance dossier untuk Wildan Musyafa Hadzami, CTT, CPTT, dibangun menggunakan Rust, WebAssembly, dan TypeScript.",
-      tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
-      image: "/images/projects/wildan-portfolio.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
-      demoUrl: "https://porto-wildan-dusky.vercel.app"
     },
     {
       name: "Studyplan App",
@@ -1035,16 +993,6 @@ const jaProfile: ProfileData = {
       demoUrl: "https://studyplan.cloud"
     },
     {
-      name: "BDSorter",
-      subtitle: "CRM誕生日Excel→Qiscus用CSV自動仕分けツール",
-      type: "インターン制作 · PT Kasoem",
-      description:
-        "PT Kasoemのインターンお別れギフトとしてPython・Pandas・Tkinterで開発したデスクトップアプリ。誕生日（1〜31日）ごとに顧客Excelを分割し、電話番号を正規化してQiscus用CSVを出力します。",
-      tags: ["Python", "Pandas", "Tkinter", "OpenPyXL", "Excel Automation"],
-      image: "/images/projects/bdsorter.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/bdsorter"
-    },
-    {
       name: "mikinoshibi",
       subtitle: "個人ポートフォリオ & CVサイト",
       type: "個人制作 · Static Site",
@@ -1054,17 +1002,6 @@ const jaProfile: ProfileData = {
       image: "/images/projects/mikinoshibi.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/shibi",
       demoUrl: "https://amiki.my.id"
-    },
-    {
-      name: "Wildan Portfolio",
-      subtitle: "Editorial Assurance Dossier",
-      type: "クライアント制作 · WebAssembly",
-      description:
-        "Wildan Musyafa Hadzami, CTT, CPTT向けに制作した個人ポートフォリオ＆エディトリアル・アシュアランス・ドシエ。Rust・WebAssembly・TypeScriptで構築しています。",
-      tags: ["Rust", "WebAssembly", "TypeScript", "Vite", "Vercel"],
-      image: "/images/projects/wildan-portfolio.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/porto-wildan",
-      demoUrl: "https://porto-wildan-dusky.vercel.app"
     },
     {
       name: "Studyplan App",
