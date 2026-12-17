@@ -62,7 +62,7 @@
                         rel="noreferrer"
                         class="cert-btn primary"
                       >
-                        {p.ui.certs.verifyCredly} &nearr;
+                        {cert.verifyLabel ?? p.ui.certs.verifyCredly} &nearr;
                       </a>
                     {/if}
                   </div>

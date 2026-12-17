@@ -40,6 +40,7 @@ export interface CertificationItem {
   image: string;
   extraImages?: string[];
   verifyUrl?: string;
+  verifyLabel?: string;
 }
 
 export interface PublicationItem {
@@ -292,7 +293,9 @@ const enProfile: ProfileData = {
       title: "Gemini Certified Student (University)",
       issuer: "Google for Education",
       issuedOn: "Dec 17, 2026",
-      image: "/images/certs/gemini-certified-student-cert.jpg"
+      image: "/images/certs/gemini-certified-student-cert.jpg",
+      verifyUrl: "https://edu.google.accredible.com/695a4084-e8d8-41ff-9ba8-bf1d65558325#acc.PvVGJrSi",
+      verifyLabel: "Verify on Accredible"
     },
     {
       title: "Build an AI Agent",
@@ -636,7 +639,9 @@ const idProfile: ProfileData = {
       title: "Gemini Certified Student (University)",
       issuer: "Google for Education",
       issuedOn: "17 Des 2026",
-      image: "/images/certs/gemini-certified-student-cert.jpg"
+      image: "/images/certs/gemini-certified-student-cert.jpg",
+      verifyUrl: "https://edu.google.accredible.com/695a4084-e8d8-41ff-9ba8-bf1d65558325#acc.PvVGJrSi",
+      verifyLabel: "Verifikasi di Accredible"
     },
     {
       title: "Build an AI Agent",
@@ -979,7 +984,9 @@ const jaProfile: ProfileData = {
       title: "Gemini Certified Student (University)",
       issuer: "Google for Education",
       issuedOn: "2026年12月17日",
-      image: "/images/certs/gemini-certified-student-cert.jpg"
+      image: "/images/certs/gemini-certified-student-cert.jpg",
+      verifyUrl: "https://edu.google.accredible.com/695a4084-e8d8-41ff-9ba8-bf1d65558325#acc.PvVGJrSi",
+      verifyLabel: "Accredibleで確認"
     },
     {
       title: "Build an AI Agent",
