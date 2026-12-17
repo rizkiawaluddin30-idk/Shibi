@@ -305,6 +305,15 @@ const enProfile: ProfileData = {
       issuer: "IBM SkillsBuild",
       issuedOn: "Dec 11, 2026",
       image: "/images/certs/ibm-web-dev-cert.jpg",
+      extraImages: [
+        "/images/certs/ibm-web-dev-course-1.jpg",
+        "/images/certs/ibm-web-dev-course-2.jpg",
+        "/images/certs/ibm-web-dev-course-3.jpg",
+        "/images/certs/ibm-web-dev-course-4.jpg",
+        "/images/certs/ibm-web-dev-course-5.jpg",
+        "/images/certs/ibm-web-dev-course-6.jpg",
+        "/images/certs/ibm-web-dev-course-7.jpg"
+      ],
       verifyUrl: "https://www.credly.com/badges/62a58a38-9934-4281-b79d-51ee14a140fc"
     },
     {
@@ -620,6 +629,15 @@ const idProfile: ProfileData = {
       issuer: "IBM SkillsBuild",
       issuedOn: "11 Des 2026",
       image: "/images/certs/ibm-web-dev-cert.jpg",
+      extraImages: [
+        "/images/certs/ibm-web-dev-course-1.jpg",
+        "/images/certs/ibm-web-dev-course-2.jpg",
+        "/images/certs/ibm-web-dev-course-3.jpg",
+        "/images/certs/ibm-web-dev-course-4.jpg",
+        "/images/certs/ibm-web-dev-course-5.jpg",
+        "/images/certs/ibm-web-dev-course-6.jpg",
+        "/images/certs/ibm-web-dev-course-7.jpg"
+      ],
       verifyUrl: "https://www.credly.com/badges/62a58a38-9934-4281-b79d-51ee14a140fc"
     },
     {
@@ -934,6 +952,15 @@ const jaProfile: ProfileData = {
       issuer: "IBM SkillsBuild",
       issuedOn: "2026年12月11日",
       image: "/images/certs/ibm-web-dev-cert.jpg",
+      extraImages: [
+        "/images/certs/ibm-web-dev-course-1.jpg",
+        "/images/certs/ibm-web-dev-course-2.jpg",
+        "/images/certs/ibm-web-dev-course-3.jpg",
+        "/images/certs/ibm-web-dev-course-4.jpg",
+        "/images/certs/ibm-web-dev-course-5.jpg",
+        "/images/certs/ibm-web-dev-course-6.jpg",
+        "/images/certs/ibm-web-dev-course-7.jpg"
+      ],
       verifyUrl: "https://www.credly.com/badges/62a58a38-9934-4281-b79d-51ee14a140fc"
     },
     {
