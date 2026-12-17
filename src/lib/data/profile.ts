@@ -295,6 +295,14 @@ const enProfile: ProfileData = {
       image: "/images/certs/gemini-certified-student-cert.jpg"
     },
     {
+      title: "Build an AI Agent",
+      issuer: "IBM SkillsBuild",
+      issuedOn: "Dec 16, 2026",
+      image: "/images/certs/ibm-build-ai-agent-cert.jpg",
+      extraImages: ["/images/certs/ibm-intelligent-by-design-cert.jpg"],
+      verifyUrl: "https://www.credly.com/go/MpuJiKzg"
+    },
+    {
       title: "Generative AI Essentials: Using LLMs to Work with Data",
       issuer: "IBM SkillsBuild",
       issuedOn: "Dec 15, 2026",
@@ -631,6 +639,14 @@ const idProfile: ProfileData = {
       image: "/images/certs/gemini-certified-student-cert.jpg"
     },
     {
+      title: "Build an AI Agent",
+      issuer: "IBM SkillsBuild",
+      issuedOn: "16 Des 2026",
+      image: "/images/certs/ibm-build-ai-agent-cert.jpg",
+      extraImages: ["/images/certs/ibm-intelligent-by-design-cert.jpg"],
+      verifyUrl: "https://www.credly.com/go/MpuJiKzg"
+    },
+    {
       title: "Generative AI Essentials: Using LLMs to Work with Data",
       issuer: "IBM SkillsBuild",
       issuedOn: "15 Des 2026",
@@ -964,6 +980,14 @@ const jaProfile: ProfileData = {
       issuer: "Google for Education",
       issuedOn: "2026年12月17日",
       image: "/images/certs/gemini-certified-student-cert.jpg"
+    },
+    {
+      title: "Build an AI Agent",
+      issuer: "IBM SkillsBuild",
+      issuedOn: "2026年12月16日",
+      image: "/images/certs/ibm-build-ai-agent-cert.jpg",
+      extraImages: ["/images/certs/ibm-intelligent-by-design-cert.jpg"],
+      verifyUrl: "https://www.credly.com/go/MpuJiKzg"
     },
     {
       title: "Generative AI Essentials: Using LLMs to Work with Data",
