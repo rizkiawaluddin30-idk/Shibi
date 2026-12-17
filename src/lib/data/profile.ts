@@ -289,6 +289,12 @@ const enProfile: ProfileData = {
   ],
   certifications: [
     {
+      title: "Gemini Certified Student (University)",
+      issuer: "Google for Education",
+      issuedOn: "Dec 17, 2026",
+      image: "/images/certs/gemini-certified-student-cert.jpg"
+    },
+    {
       title: "Fundamentals of Node.js",
       issuer: "BISA AI Academy",
       issuedOn: "Dec 12, 2026",
@@ -598,6 +604,12 @@ const idProfile: ProfileData = {
   ],
   certifications: [
     {
+      title: "Gemini Certified Student (University)",
+      issuer: "Google for Education",
+      issuedOn: "17 Des 2026",
+      image: "/images/certs/gemini-certified-student-cert.jpg"
+    },
+    {
       title: "Dasar-Dasar Node.js",
       issuer: "BISA AI Academy",
       issuedOn: "12 Des 2026",
@@ -905,6 +917,12 @@ const jaProfile: ProfileData = {
     }
   ],
   certifications: [
+    {
+      title: "Gemini Certified Student (University)",
+      issuer: "Google for Education",
+      issuedOn: "2026年12月17日",
+      image: "/images/certs/gemini-certified-student-cert.jpg"
+    },
     {
       title: "Node.jsの基礎",
       issuer: "BISA AI Academy",
