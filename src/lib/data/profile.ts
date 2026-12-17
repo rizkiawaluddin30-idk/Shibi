@@ -295,6 +295,18 @@ const enProfile: ProfileData = {
       image: "/images/certs/gemini-certified-student-cert.jpg"
     },
     {
+      title: "Generative AI Essentials: Using LLMs to Work with Data",
+      issuer: "IBM SkillsBuild",
+      issuedOn: "Dec 15, 2026",
+      image: "/images/certs/ibm-genai-essentials-cert.jpg",
+      extraImages: [
+        "/images/certs/ibm-granite-classifying-cert.jpg",
+        "/images/certs/ibm-granite-summarizing-cert.jpg",
+        "/images/certs/ibm-intro-llm-cert.jpg"
+      ],
+      verifyUrl: "https://www.credly.com/go/q8yw72cz"
+    },
+    {
       title: "Fundamentals of Node.js",
       issuer: "BISA AI Academy",
       issuedOn: "Dec 12, 2026",
@@ -619,6 +631,18 @@ const idProfile: ProfileData = {
       image: "/images/certs/gemini-certified-student-cert.jpg"
     },
     {
+      title: "Generative AI Essentials: Using LLMs to Work with Data",
+      issuer: "IBM SkillsBuild",
+      issuedOn: "15 Des 2026",
+      image: "/images/certs/ibm-genai-essentials-cert.jpg",
+      extraImages: [
+        "/images/certs/ibm-granite-classifying-cert.jpg",
+        "/images/certs/ibm-granite-summarizing-cert.jpg",
+        "/images/certs/ibm-intro-llm-cert.jpg"
+      ],
+      verifyUrl: "https://www.credly.com/go/q8yw72cz"
+    },
+    {
       title: "Dasar-Dasar Node.js",
       issuer: "BISA AI Academy",
       issuedOn: "12 Des 2026",
@@ -940,6 +964,18 @@ const jaProfile: ProfileData = {
       issuer: "Google for Education",
       issuedOn: "2026年12月17日",
       image: "/images/certs/gemini-certified-student-cert.jpg"
+    },
+    {
+      title: "Generative AI Essentials: Using LLMs to Work with Data",
+      issuer: "IBM SkillsBuild",
+      issuedOn: "2026年12月15日",
+      image: "/images/certs/ibm-genai-essentials-cert.jpg",
+      extraImages: [
+        "/images/certs/ibm-granite-classifying-cert.jpg",
+        "/images/certs/ibm-granite-summarizing-cert.jpg",
+        "/images/certs/ibm-intro-llm-cert.jpg"
+      ],
+      verifyUrl: "https://www.credly.com/go/q8yw72cz"
     },
     {
       title: "Node.jsの基礎",
