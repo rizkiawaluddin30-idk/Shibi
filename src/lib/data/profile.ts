@@ -458,6 +458,16 @@ const enProfile: ProfileData = {
       tags: ["Tauri v2", "Rust", "TypeScript", "YouTube Music", "Local-First"],
       image: "/images/projects/mikify.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikify"
+    },
+    {
+      name: "Mikihub",
+      subtitle: "Custom Link-in-Bio Hub",
+      type: "Personal Project · Astro",
+      description:
+        "A custom Linktree-style link-in-bio page built with Astro for full design freedom and zero paywalls, giving me complete control over layout, styling, and links.",
+      tags: ["Astro", "TypeScript", "CSS", "Static Site"],
+      image: "/images/projects/mikihub.jpg",
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub"
     }
   ],
   publications: [
@@ -804,6 +814,16 @@ const idProfile: ProfileData = {
       tags: ["Tauri v2", "Rust", "TypeScript", "YouTube Music", "Local-First"],
       image: "/images/projects/mikify.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikify"
+    },
+    {
+      name: "Mikihub",
+      subtitle: "Halaman Link-in-Bio Kustom",
+      type: "Proyek Pribadi · Astro",
+      description:
+        "Halaman link-in-bio ala Linktree yang dibuat sendiri pakai Astro agar bebas kustomisasi tampilan, layout, dan tautan tanpa batasan atau fitur berbayar.",
+      tags: ["Astro", "TypeScript", "CSS", "Static Site"],
+      image: "/images/projects/mikihub.jpg",
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub"
     }
   ],
   publications: [
@@ -1149,6 +1169,16 @@ const jaProfile: ProfileData = {
       tags: ["Tauri v2", "Rust", "TypeScript", "YouTube Music", "Local-First"],
       image: "/images/projects/mikify.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikify"
+    },
+    {
+      name: "Mikihub",
+      subtitle: "カスタムリンク集（Link-in-Bio）",
+      type: "個人制作 · Astro",
+      description:
+        "Linktreeの制限や有料プランに縛られず、デザインやレイアウトを自由にカスタマイズするためにAstroで自作したLink-in-Bioページです。",
+      tags: ["Astro", "TypeScript", "CSS", "Static Site"],
+      image: "/images/projects/mikihub.jpg",
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub"
     }
   ],
   publications: [
