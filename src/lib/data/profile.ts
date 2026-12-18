@@ -206,22 +206,19 @@ const enProfile: ProfileData = {
     {
       category: "core_stack",
       items: [
+        "HTML",
+        "CSS",
         "TypeScript",
+        "PHP",
         "Tailwind CSS",
         "Bootstrap 5",
         "React & Vite",
+        "Svelte & SvelteKit",
+        "Astro",
+        "Vue.js",
         "Express.js",
         "Node.js",
-        "Laravel"
-      ]
-    },
-    {
-      category: "currently_learning",
-      items: [
-        "Svelte & SvelteKit (used in this site!)",
-        "Rust",
-        "WebAssembly",
-        "Vue.js",
+        "Laravel",
         "CodeIgniter",
         "Django",
         "Flask",
@@ -231,7 +228,18 @@ const enProfile: ProfileData = {
     },
     {
       category: "data_&_tools",
-      items: ["Python", "Pandas", "Tkinter", "MySQL", "Excel", "Git & GitHub"]
+      items: [
+        "Python",
+        "Pandas",
+        "Tkinter",
+        "Rust",
+        "WebAssembly",
+        "Kotlin",
+        "C++",
+        "MySQL",
+        "Excel",
+        "Git & GitHub"
+      ]
     }
   ],
   experiences: [
@@ -567,30 +575,7 @@ const idProfile: ProfileData = {
     "Di luar ngoding, saya suka banget main game, terutama Genshin Impact (UID saya 800 loh, pemain aktif sejak Day 1 sampai sekarang!). Dari hobi main game itu, saya juga sempat mulai gaming live stream sederhana di TikTok, walau yang nonton kadang masih telur alias 0. Saya juga penikmat berat musik J-Pop, khususnya lagu-lagu back number karena rasanya selalu relate dan menggambarkan my kisah hidup saya.",
     "Tapi yah, di balik semua itu, saya tetap mahasiswa yang lagi berusaha survive dan masuk ke dunia profesional. Jadi akhir-akhir ini, waktu buat hobi tadi jauh lebih sedikit dibanding memandangi baris kode di VS Code dan dokumen penelitian di Word."
   ],
-  skills: [
-    {
-      category: "core_stack",
-      items: enProfile.skills[0].items
-    },
-    {
-      category: "currently_learning",
-      items: [
-        "Svelte & SvelteKit (dipakai di web ini!)",
-        "Rust",
-        "WebAssembly",
-        "Vue.js",
-        "CodeIgniter",
-        "Django",
-        "Flask",
-        "Ruby",
-        "Go Frameworks"
-      ]
-    },
-    {
-      category: "data_&_tools",
-      items: enProfile.skills[2].items
-    }
-  ],
+  skills: enProfile.skills,
   experiences: [
     {
       role: "Magang Divisi Finance (R&D & Skripsi)",
@@ -923,30 +908,7 @@ const jaProfile: ProfileData = {
     "コーディング以外の時間はゲームが大好きで、特に原神（Genshin Impact）はUID 800番台でリリース初日からずっと遊んでいます。その流れでTikTokのゲーム配信もゆるく始めました（視聴者が0人の日もありますが、気にせず楽しんでいます）。J-POPも大好きで、特にback numberの曲は自分の人生みたいでよく聴いています。",
     "とはいえ今はプロの世界に向けて頑張る時期なので、最近は趣味の時間よりVS Codeのコードや研究論文のWord画面を見つめている時間の方がずっと長くなっています。"
   ],
-  skills: [
-    {
-      category: "core_stack",
-      items: enProfile.skills[0].items
-    },
-    {
-      category: "currently_learning",
-      items: [
-        "Svelte & SvelteKit (このサイトで使用!)",
-        "Rust",
-        "WebAssembly",
-        "Vue.js",
-        "CodeIgniter",
-        "Django",
-        "Flask",
-        "Ruby",
-        "Go Frameworks"
-      ]
-    },
-    {
-      category: "data_&_tools",
-      items: enProfile.skills[2].items
-    }
-  ],
+  skills: enProfile.skills,
   experiences: [
     {
       role: "ファイナンス部門インターン（R&D・卒業論文）",
