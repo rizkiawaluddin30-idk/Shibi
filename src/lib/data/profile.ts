@@ -467,7 +467,8 @@ const enProfile: ProfileData = {
         "A custom Linktree-style link-in-bio page built with Astro for full design freedom and zero paywalls, giving me complete control over layout, styling, and links.",
       tags: ["Astro", "TypeScript", "CSS", "Static Site"],
       image: "/images/projects/mikihub.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub"
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub",
+      demoUrl: "https://mikihub.my.id"
     }
   ],
   publications: [
@@ -823,7 +824,8 @@ const idProfile: ProfileData = {
         "Halaman link-in-bio ala Linktree yang dibuat sendiri pakai Astro agar bebas kustomisasi tampilan, layout, dan tautan tanpa batasan atau fitur berbayar.",
       tags: ["Astro", "TypeScript", "CSS", "Static Site"],
       image: "/images/projects/mikihub.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub"
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub",
+      demoUrl: "https://mikihub.my.id"
     }
   ],
   publications: [
@@ -1178,7 +1180,8 @@ const jaProfile: ProfileData = {
         "Linktreeの制限や有料プランに縛られず、デザインやレイアウトを自由にカスタマイズするためにAstroで自作したLink-in-Bioページです。",
       tags: ["Astro", "TypeScript", "CSS", "Static Site"],
       image: "/images/projects/mikihub.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub"
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub",
+      demoUrl: "https://mikihub.my.id"
     }
   ],
   publications: [
