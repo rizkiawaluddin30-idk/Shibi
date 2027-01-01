@@ -31,6 +31,7 @@ export interface ProjectItem {
   image?: string;
   repoUrl?: string;
   demoUrl?: string;
+  privateLabel?: string;
 }
 
 export interface CertificationItem {
@@ -91,6 +92,7 @@ export interface UiStrings {
     repo: string;
     demo: string;
     readPaper: string;
+    privateProject: string;
   };
   certs: {
     preview: string;
@@ -458,14 +460,14 @@ const enProfile: ProfileData = {
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     },
     {
-      name: "Mikify",
+      name: "myu",
       subtitle: "Local-First Music Player & YouTube Music Streamer",
       type: "Personal Project · Tauri v2",
       description:
-        "A cross-platform (Windows & Android) local-first music player that also supports streaming from your YouTube Music library, built with Rust and Tauri v2.",
-      tags: ["Tauri v2", "Rust", "TypeScript", "YouTube Music", "Local-First"],
-      image: "/images/projects/mikify.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikify"
+        "A cross-platform (Windows & Android) local-first music player with native WASAPI playback, SQLite library indexing, and YouTube Music library streaming, built with Rust, Tauri v2, and Svelte 5.",
+      tags: ["Tauri v2", "Rust", "Svelte 5", "Tailwind CSS v4", "SQLite"],
+      image: "/images/projects/myu.jpg",
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Myu"
     },
     {
       name: "Mikihub",
@@ -477,6 +479,16 @@ const enProfile: ProfileData = {
       image: "/images/projects/mikihub.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub",
       demoUrl: "https://mikihub.my.id"
+    },
+    {
+      name: "Haloo",
+      subtitle: "Personal Self-Hosted Local AI Companion",
+      type: "Personal Project · Self-Hosted AI",
+      description:
+        "Born out of frustration with ad-heavy and overpriced AI roleplay chat apps. Runs as a clean Android app (SvelteKit + Capacitor) streaming over LAN from a Rust host and local llama.cpp model on PC, complete with custom characters, SQLite FTS5 long-term memory, and a relationship engine.",
+      tags: ["Rust", "SvelteKit", "Capacitor", "llama.cpp", "SQLite"],
+      image: "/images/projects/haloo.jpg",
+      privateLabel: "Private Project · Self-Hosted"
     }
   ],
   publications: [
@@ -532,7 +544,8 @@ const enProfile: ProfileData = {
     projects: {
       repo: "GitHub Repo",
       demo: "Live Demo",
-      readPaper: "Read on ResearchGate"
+      readPaper: "Read on ResearchGate",
+      privateProject: "Private Project"
     },
     certs: {
       preview: "Preview",
@@ -792,14 +805,14 @@ const idProfile: ProfileData = {
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     },
     {
-      name: "Mikify",
+      name: "myu",
       subtitle: "Pemutar Musik Local-First & Streaming YouTube Music",
       type: "Proyek Pribadi · Tauri v2",
       description:
-        "Aplikasi pemutar musik lintas platform (Windows & Android) berbasis local-first yang juga mendukung streaming langsung dari library YouTube Music, dibangun dengan Rust dan Tauri v2.",
-      tags: ["Tauri v2", "Rust", "TypeScript", "YouTube Music", "Local-First"],
-      image: "/images/projects/mikify.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikify"
+        "Aplikasi pemutar musik lintas platform (Windows & Android) berbasis local-first dengan dukungan audio WASAPI, indeks pustaka SQLite, dan streaming langsung dari library YouTube Music, dibangun dengan Rust, Tauri v2, dan Svelte 5.",
+      tags: ["Tauri v2", "Rust", "Svelte 5", "Tailwind CSS v4", "SQLite"],
+      image: "/images/projects/myu.jpg",
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Myu"
     },
     {
       name: "Mikihub",
@@ -811,6 +824,16 @@ const idProfile: ProfileData = {
       image: "/images/projects/mikihub.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub",
       demoUrl: "https://mikihub.my.id"
+    },
+    {
+      name: "Haloo",
+      subtitle: "Aplikasi Chat AI Companion Lokal & Self-Hosted",
+      type: "Proyek Pribadi · Self-Hosted AI",
+      description:
+        "Berawal dari kesal dengan aplikasi chat AI roleplay yang penuh iklan dan biaya langganan tak wajar. Aplikasi chat berjalan di Android (SvelteKit + Capacitor) sambil terhubung via LAN ke backend Rust dan model llama.cpp lokal di PC, lengkap dengan karakter kustom, memori jangka panjang SQLite FTS5, dan relationship engine.",
+      tags: ["Rust", "SvelteKit", "Capacitor", "llama.cpp", "SQLite"],
+      image: "/images/projects/haloo.jpg",
+      privateLabel: "Proyek Pribadi · Self-Hosted"
     }
   ],
   publications: [
@@ -865,7 +888,8 @@ const idProfile: ProfileData = {
     projects: {
       repo: "Repo GitHub",
       demo: "Demo Live",
-      readPaper: "Baca di ResearchGate"
+      readPaper: "Baca di ResearchGate",
+      privateProject: "Proyek Pribadi"
     },
     certs: {
       preview: "Pratinjau",
@@ -1125,14 +1149,14 @@ const jaProfile: ProfileData = {
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Studyplan-App"
     },
     {
-      name: "Mikify",
+      name: "myu",
       subtitle: "ローカルファースト音楽プレイヤー & YouTube Music連携",
       type: "個人制作 · Tauri v2",
       description:
-        "Windows・Android対応のローカルファースト音楽プレイヤー。YouTube Musicライブラリのストリーミング再生にも対応しており、RustとTauri v2で構築しています。",
-      tags: ["Tauri v2", "Rust", "TypeScript", "YouTube Music", "Local-First"],
-      image: "/images/projects/mikify.jpg",
-      repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikify"
+        "Windows・Android対応のローカルファースト音楽プレイヤー。WASAPIオーディオやSQLiteライブラリ管理に加え、YouTube Musicのストリーミング再生にも対応。Rust・Tauri v2・Svelte 5で構築しています。",
+      tags: ["Tauri v2", "Rust", "Svelte 5", "Tailwind CSS v4", "SQLite"],
+      image: "/images/projects/myu.jpg",
+      repoUrl: "https://github.com/rizkiawaluddin30-idk/Myu"
     },
     {
       name: "Mikihub",
@@ -1144,6 +1168,16 @@ const jaProfile: ProfileData = {
       image: "/images/projects/mikihub.jpg",
       repoUrl: "https://github.com/rizkiawaluddin30-idk/Mikihub",
       demoUrl: "https://mikihub.my.id"
+    },
+    {
+      name: "Haloo",
+      subtitle: "ローカル実行型パーソナルAIチャットアプリ",
+      type: "個人制作 · Self-Hosted AI",
+      description:
+        "広告だらけで高額なAIロールプレイアプリへの不満から自作したプライベートアプリ。Androidクライアント（SvelteKit + Capacitor）からLAN経由でPC上のRustホストとローカルllama.cppモデルへ接続し、カスタムキャラクター、SQLite FTS5長期記憶、関係性エンジンを備えています。",
+      tags: ["Rust", "SvelteKit", "Capacitor", "llama.cpp", "SQLite"],
+      image: "/images/projects/haloo.jpg",
+      privateLabel: "非公開プロジェクト · セルフホスト"
     }
   ],
   publications: [
@@ -1198,7 +1232,8 @@ const jaProfile: ProfileData = {
     projects: {
       repo: "GitHub",
       demo: "デモを見る",
-      readPaper: "ResearchGateで読む"
+      readPaper: "ResearchGateで読む",
+      privateProject: "非公開プロジェクト"
     },
     certs: {
       preview: "プレビュー",

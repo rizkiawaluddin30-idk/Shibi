@@ -60,7 +60,7 @@
                 </a>
               {/if}
               {#if !project.repoUrl && !project.demoUrl}
-                <span class="internal-badge">Internal Tool · PT Kasoem</span>
+                <span class="internal-badge">{project.privateLabel ?? p.ui.projects.privateProject}</span>
               {/if}
             </div>
           </div>
